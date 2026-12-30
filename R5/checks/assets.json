@@ -1,0 +1,1242 @@
+{
+  "draft": false,
+  "renders": [
+    {
+      "key": "X01_Campus",
+      "study": "X",
+      "title": "一职校园整体",
+      "size": [
+        3040,
+        4282
+      ],
+      "mode": "RGB",
+      "sha256": "fea37e17f8b1c7c427e92725ffddc445e43fe6894f9e2481692a3fde02add9ec",
+      "channelDeltaPeak": 128,
+      "channelDeltaMean": 21.4901,
+      "embeddedSize": [
+        1090,
+        1536
+      ],
+      "meanPreviewError": 0.471
+    },
+    {
+      "key": "X15_Sweep",
+      "study": "X",
+      "title": "由水岸望向楼群",
+      "size": [
+        3240,
+        1862
+      ],
+      "mode": "RGB",
+      "sha256": "9b4727fcb90fe43b4ba9dc7e552c5640c9bac0cad9a4e908c2f1587ddd375e47",
+      "channelDeltaPeak": 121,
+      "channelDeltaMean": 16.7839,
+      "embeddedSize": [
+        1536,
+        883
+      ],
+      "meanPreviewError": 0.608
+    },
+    {
+      "key": "X08_Gates",
+      "study": "X",
+      "title": "行政楼与前广场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "d51e1ef49ed8efeb144cdc9519a37f0f0a0c1c649bfe3e4104308741dd2933e7",
+      "channelDeltaPeak": 123,
+      "channelDeltaMean": 15.8739,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.512
+    },
+    {
+      "key": "X16_Ground",
+      "study": "X",
+      "title": "从檐下仰望",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "395d80f2f273d6186fa5ed80501e1fa131005135815cc9021665a17f9da67f21",
+      "channelDeltaPeak": 121,
+      "channelDeltaMean": 19.1815,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.505
+    },
+    {
+      "key": "X03_Teaching",
+      "study": "X",
+      "title": "教学楼群",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "20067ce3a3fdee83aab6c0169bba69d8f045ce130cd17902c781a37a0a407297",
+      "channelDeltaPeak": 126,
+      "channelDeltaMean": 19.1348,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.437
+    },
+    {
+      "key": "X09_Arcades",
+      "study": "X",
+      "title": "横廊的对景",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "ee90744a014c9099d9db7e364b2f1dedc4e8aa2f6d06e7a611fdf0cf3c0457f9",
+      "channelDeltaPeak": 105,
+      "channelDeltaMean": 13.6402,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.353
+    },
+    {
+      "key": "X14_Wings",
+      "study": "X",
+      "title": "层层展开的楼翼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "58c36d5b8f48881b5645ade07d09c94c9a987d66ad1578a9e100458d94fad942",
+      "channelDeltaPeak": 127,
+      "channelDeltaMean": 22.8729,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.39
+    },
+    {
+      "key": "X04_Living",
+      "study": "X",
+      "title": "成排的生活楼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "e3a2ee252c244d8df40de4619ccc763837a870a3ceac813d6fb0e59449249e91",
+      "channelDeltaPeak": 122,
+      "channelDeltaMean": 17.0616,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.421
+    },
+    {
+      "key": "X13_Loggia",
+      "study": "X",
+      "title": "阳台近景",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "2b295fa5254d933a8ba4627cbfc6d554d7c10d6e473e1f1a0fc2c2d825a183f5",
+      "channelDeltaPeak": 84,
+      "channelDeltaMean": 11.7999,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.475
+    },
+    {
+      "key": "X07_Craft",
+      "study": "X",
+      "title": "实训楼的锯齿顶",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "1c1ce330a10444329dd4d5835c93f2b4d71de3ff648d2e9d770a12f1b1903142",
+      "channelDeltaPeak": 125,
+      "channelDeltaMean": 23.8054,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.436
+    },
+    {
+      "key": "X11_Terrace",
+      "study": "X",
+      "title": "乐膳坊的弧面",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "ee6ffab4da148eb9c6e529f5ff411bcb299cea5652c1c8e160ca6f42f797b4a4",
+      "channelDeltaPeak": 132,
+      "channelDeltaMean": 16.0521,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.381
+    },
+    {
+      "key": "X02_Garden",
+      "study": "X",
+      "title": "校园左侧的水岸",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "05244621444deae0cfaf49b37a164f40da4b3dc4c431e1ab0ce6644601751fbe",
+      "channelDeltaPeak": 116,
+      "channelDeltaMean": 29.4187,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.432
+    },
+    {
+      "key": "X06_Oval",
+      "study": "X",
+      "title": "德修楼与图书楼翼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "3ff799a975fe9e336622e7245d87cd50ea299b70a60e189deff2f282c33a0d70",
+      "channelDeltaPeak": 97,
+      "channelDeltaMean": 15.1547,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.488
+    },
+    {
+      "key": "X12_Park",
+      "study": "X",
+      "title": "水边的露天阶台",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "b96f54aa646f682af0dae8601a906c66af44aa5aae2ef32aa2b0647e6a71cfb5",
+      "channelDeltaPeak": 113,
+      "channelDeltaMean": 38.6389,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.315
+    },
+    {
+      "key": "X17_Roof",
+      "study": "X",
+      "title": "折檐亭",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "7b8a4af603abd62f256d7d509e403c19dc503b589774c7cb67309cbbe9b32bbb",
+      "channelDeltaPeak": 113,
+      "channelDeltaMean": 25.6258,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.438
+    },
+    {
+      "key": "X05_Field",
+      "study": "X",
+      "title": "跑道与足球场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "8de5732ee1305d219579a2e26fa5500c75263811671a2fb42b3004890d2b489d",
+      "channelDeltaPeak": 135,
+      "channelDeltaMean": 26.7779,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.263
+    },
+    {
+      "key": "X10_Ball",
+      "study": "X",
+      "title": "风雨操场与篮球场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "2c9b89e62d9f646664cab1b714fa7e2ff134671b954141fc4624f9455bf0968c",
+      "channelDeltaPeak": 131,
+      "channelDeltaMean": 31.4276,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.38
+    },
+    {
+      "key": "X18_Hoop",
+      "study": "X",
+      "title": "篮架下的视角",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "244cfa456baa0f1a8aad3c1975c09fd4a4a45811309d21ccfa8476bc638404df",
+      "channelDeltaPeak": 123,
+      "channelDeltaMean": 26.4115,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.466
+    },
+    {
+      "key": "X19_Volley",
+      "study": "X",
+      "title": "排球与五人制球场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "d7c39bb79af3212157af73c3034f0d9076b634460bf3eeb54f9e67b1f5aa9788",
+      "channelDeltaPeak": 134,
+      "channelDeltaMean": 33.7691,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.394
+    },
+    {
+      "key": "X20_Diagonal",
+      "study": "X",
+      "title": "斜向双庭院",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "9d949500605918f991d141af51e476b254592267cc93bb8ec74b100ea2c3807a",
+      "channelDeltaPeak": 115,
+      "channelDeltaMean": 25.8111,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.408
+    },
+    {
+      "key": "X21_Halls",
+      "study": "X",
+      "title": "食堂与生活配套",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "53cb74d7a74d31c5bb317afe55eb1533e5593ae95d669e9762e2ffbf3274afaf",
+      "channelDeltaPeak": 133,
+      "channelDeltaMean": 21.7405,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.353
+    },
+    {
+      "key": "X22_Workshop",
+      "study": "X",
+      "title": "高侧窗与工作间",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "bb51091b9dac1fa58946f0cf4c6fb5c32e2648a95a6713b982815ed2e673425b",
+      "channelDeltaPeak": 98,
+      "channelDeltaMean": 12.9657,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.397
+    },
+    {
+      "key": "X23_South",
+      "study": "X",
+      "title": "下方楼群",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "8023de973ba9a507a439ec33af0ef664427de7947b826b7ecf104f57df31a465",
+      "channelDeltaPeak": 133,
+      "channelDeltaMean": 24.6242,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.291
+    },
+    {
+      "key": "X24_Courts",
+      "study": "X",
+      "title": "楼间的白色连廊",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "f59127f8240a1630fd430361c84b173f6906c30e5de3916372f71181bad5b9d9",
+      "channelDeltaPeak": 117,
+      "channelDeltaMean": 20.9034,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.469
+    },
+    {
+      "key": "X25_Upper",
+      "study": "X",
+      "title": "上排生活楼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "62c2069f00e7fec8bf71bb43cab4b6f8a39a28a139d58a88cd1918ecd1a39e3c",
+      "channelDeltaPeak": 110,
+      "channelDeltaMean": 15.6745,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.33
+    },
+    {
+      "key": "X26_West",
+      "study": "X",
+      "title": "滋膳坊",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "e5e2391d9e3daacb43325e01ff50c787c9e37b8d5e4714cb5d6504386070aaea",
+      "channelDeltaPeak": 122,
+      "channelDeltaMean": 23.9939,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.354
+    },
+    {
+      "key": "X27_East",
+      "study": "X",
+      "title": "珍膳坊与配套楼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "664b52e7ea8be7a3c5767749ef989e0b2af24dee40c331df3350da312cd80781",
+      "channelDeltaPeak": 115,
+      "channelDeltaMean": 17.0337,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.405
+    },
+    {
+      "key": "X28_Auto",
+      "study": "X",
+      "title": "圆形汽车练习场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "9076d1ad1ab5497f3fd271f3a79455acb1aace517a5b6ef16f542d9cf6fa3c02",
+      "channelDeltaPeak": 117,
+      "channelDeltaMean": 22.3195,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.399
+    },
+    {
+      "key": "X29_Car",
+      "study": "X",
+      "title": "练习车细部",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "9f440841d1dd306d0d7d465c6511eafe377f45d27711a1e37f989e1e8e631226",
+      "channelDeltaPeak": 117,
+      "channelDeltaMean": 15.6747,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.5
+    },
+    {
+      "key": "X30_Labs",
+      "study": "X",
+      "title": "机电楼与弧窗",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "afe2f9c509b0a481caeaa81def82b609a126c7ad2b25efa06cbfe35d70e9dfa1",
+      "channelDeltaPeak": 116,
+      "channelDeltaMean": 19.7019,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.362
+    },
+    {
+      "key": "X31_Info",
+      "study": "X",
+      "title": "信息楼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "f4594bd933a37b8706719c19d84df8cf69a113de6a8e4e57da4e39673b3eb6ad",
+      "channelDeltaPeak": 126,
+      "channelDeltaMean": 22.6,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.377
+    },
+    {
+      "key": "X32_Suite",
+      "study": "X",
+      "title": "下方四栋实训楼",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "3a4435c3a1190996a83c0134f7c9979f26742c5022bcd7f37609df08f825edec",
+      "channelDeltaPeak": 124,
+      "channelDeltaMean": 23.0288,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.455
+    },
+    {
+      "key": "X33_Shade",
+      "study": "X",
+      "title": "教学楼树荫下",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "352c5319a1dba8bce27b2fdd483f28b9fa5afbf04feecc6a8d6c887c74cad024",
+      "channelDeltaPeak": 84,
+      "channelDeltaMean": 20.1137,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.394
+    },
+    {
+      "key": "X34_Street",
+      "study": "X",
+      "title": "生活区的街景",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "61158e3d68f13fb50e4f1c3a9d7d2e9ea339a3232a8b8e0e6703bb6cd9ff026b",
+      "channelDeltaPeak": 121,
+      "channelDeltaMean": 26.2893,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.484
+    },
+    {
+      "key": "X35_Concrete",
+      "study": "X",
+      "title": "近看水泥路",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "10a767354ab621f06b45264a798eb5ec0f7fdfe5e37857d206e18ed62502b92d",
+      "channelDeltaPeak": 141,
+      "channelDeltaMean": 26.0358,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.465
+    },
+    {
+      "key": "X36_Promenade",
+      "study": "X",
+      "title": "环岸望亭",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "618cc30ca00733814f4c6e2176455fdbb619015979152ede8dc5f94063aad366",
+      "channelDeltaPeak": 108,
+      "channelDeltaMean": 29.3464,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.374
+    },
+    {
+      "key": "00_Collection",
+      "study": "0",
+      "title": "六座展台",
+      "size": [
+        3200,
+        2000
+      ],
+      "mode": "RGB",
+      "sha256": "0e7791e00da7af2eec194aad0d32be9fd8f43e6355b4a283631a52813d73f724",
+      "channelDeltaPeak": 129,
+      "channelDeltaMean": 9.2674,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.628
+    },
+    {
+      "key": "01_Bridge",
+      "study": "A",
+      "title": "门楼迎光面",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "759900afd7033aa6610e6b5bc78b67ad93a10ea2098acf5f92e82e4cf87057fa",
+      "channelDeltaPeak": 114,
+      "channelDeltaMean": 9.8041,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.574
+    },
+    {
+      "key": "19_Elevation",
+      "study": "A",
+      "title": "正面展开",
+      "size": [
+        2560,
+        1174
+      ],
+      "mode": "RGB",
+      "sha256": "b706cf0d798974a229ae7a38f8f47dc0b121340ca06b70e77d7cce744cee9f91",
+      "channelDeltaPeak": 100,
+      "channelDeltaMean": 12.9083,
+      "embeddedSize": [
+        1536,
+        704
+      ],
+      "meanPreviewError": 0.759
+    },
+    {
+      "key": "02_Fins",
+      "study": "A",
+      "title": "檐上四字",
+      "size": [
+        2560,
+        1407
+      ],
+      "mode": "RGB",
+      "sha256": "f687dbf7a9e963f6413a03117ef6d23c6d85f419a9087c05bc4ae5f8d21c6910",
+      "channelDeltaPeak": 128,
+      "channelDeltaMean": 9.5077,
+      "embeddedSize": [
+        1536,
+        844
+      ],
+      "meanPreviewError": 0.597
+    },
+    {
+      "key": "15_Piers",
+      "study": "A",
+      "title": "檐下仰望",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "42159e772564c6b10b58f9356fa50be55561651e3fedca5b4c773526fda451c1",
+      "channelDeltaPeak": 66,
+      "channelDeltaMean": 10.109,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.417
+    },
+    {
+      "key": "03_Wall",
+      "study": "A",
+      "title": "侧墙题字",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "bd4b1fd070f27018caac87f8b38eb1e20f953e94afe08207881d8a77aaca450b",
+      "channelDeltaPeak": 131,
+      "channelDeltaMean": 14.4365,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.513
+    },
+    {
+      "key": "04_Court",
+      "study": "B",
+      "title": "两翼白廊",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "bb006c565fe9ca70341196cf265d721a8e54bdd68258a3f10335db08f4822574",
+      "channelDeltaPeak": 116,
+      "channelDeltaMean": 15.8819,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.412
+    },
+    {
+      "key": "05_Arcade",
+      "study": "B",
+      "title": "栏板与门窗",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "bc82524585236212b445bea0894df5d7d698a92549b0823de73b344269a650ae",
+      "channelDeltaPeak": 101,
+      "channelDeltaMean": 9.7974,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.424
+    },
+    {
+      "key": "20_Columns",
+      "study": "B",
+      "title": "圆柱与廊檐",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "e7de1cec69ab681161d7e46d61cfd0d30b1345a4c16ea849348f2673d446fe3a",
+      "channelDeltaPeak": 56,
+      "channelDeltaMean": 14.4828,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.483
+    },
+    {
+      "key": "06_Towers",
+      "study": "B",
+      "title": "镂空端塔",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "ae0727ed9913131abf31f39cea4ba3be1b9f50f5be2bb8fed0c81499c84b8d83",
+      "channelDeltaPeak": 108,
+      "channelDeltaMean": 21.4254,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.358
+    },
+    {
+      "key": "07_Crescent",
+      "study": "C",
+      "title": "弧檐与宽阶",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "9d8d96aa349192644143a926a5429c2319c4ab422f4379f4c1c6e8b9f42f250e",
+      "channelDeltaPeak": 116,
+      "channelDeltaMean": 10.9796,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.388
+    },
+    {
+      "key": "21_Curve",
+      "study": "C",
+      "title": "弧线之上",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "dbf1496e84d283e28981ebb4ed83787838cb65ecf3b2d5b3a2eb13b713a4d1d7",
+      "channelDeltaPeak": 112,
+      "channelDeltaMean": 10.022,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.516
+    },
+    {
+      "key": "08_Louvres",
+      "study": "C",
+      "title": "百叶之间",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "64fd442f5635dfc36c6b9d4200350a3b2e26de227f8b822169ba0d7a9eaa640b",
+      "channelDeltaPeak": 113,
+      "channelDeltaMean": 18.4398,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.542
+    },
+    {
+      "key": "16_Stair",
+      "study": "C",
+      "title": "细扶手与踏步",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "8c679d6178164cfe5aca02eed90e1d36b7c5bcdf9a6c517db8dd898d49e1e0bf",
+      "channelDeltaPeak": 114,
+      "channelDeltaMean": 19.2269,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.49
+    },
+    {
+      "key": "09_Hall",
+      "study": "D",
+      "title": "风雨操场",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "e43cca34ca8c09984724a2fa2c89c654f0ff86efdbdbf1bbb1788ee64cc21636",
+      "channelDeltaPeak": 150,
+      "channelDeltaMean": 16.0442,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.553
+    },
+    {
+      "key": "10_Courtline",
+      "study": "D",
+      "title": "半场一角",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "ccb1976a3b0a62e369fed689c0f89b1627e5cf35a8719d8ba41f802b19c22374",
+      "channelDeltaPeak": 146,
+      "channelDeltaMean": 24.9629,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.465
+    },
+    {
+      "key": "11_Dining",
+      "study": "E",
+      "title": "午间食堂",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "98484731b6f450d1a92fb599f039b40018f5db5a2de4fbf6a982f160d8ffdf8f",
+      "channelDeltaPeak": 80,
+      "channelDeltaMean": 14.5359,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.437
+    },
+    {
+      "key": "12_DiningCut",
+      "study": "E",
+      "title": "食堂展开",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "277610fd904043d82a2e8d24f07fb49e411ad6ef2526b3e12b3f4c97cfebbdb3",
+      "channelDeltaPeak": 81,
+      "channelDeltaMean": 15.4193,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.48
+    },
+    {
+      "key": "17_Service",
+      "study": "E",
+      "title": "取餐台",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "bb9db7fa7a23e098a024d20cafdccb4b150a91027f5b34407c69710acf58fce2",
+      "channelDeltaPeak": 85,
+      "channelDeltaMean": 12.0432,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.461
+    },
+    {
+      "key": "22_Tray",
+      "study": "E",
+      "title": "两套餐具",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "460ea01dce6421a5a525fe83533283b0be4deea3cebdbcfbb14d592e5d65bb47",
+      "channelDeltaPeak": 91,
+      "channelDeltaMean": 12.2903,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.424
+    },
+    {
+      "key": "13_Classroom",
+      "study": "F",
+      "title": "一堂几何课",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "3d1ca803c4d6967f75ba1ee6f83c49f906778f46170033e57a7e8ab3009b2843",
+      "channelDeltaPeak": 85,
+      "channelDeltaMean": 17.1396,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.475
+    },
+    {
+      "key": "14_ClassCut",
+      "study": "F",
+      "title": "教室展开",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "7ad1484df287c81231634e80e1bdb11d5043c583029431dad05e989a2c5dfc0f",
+      "channelDeltaPeak": 84,
+      "channelDeltaMean": 15.4773,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.512
+    },
+    {
+      "key": "18_Lesson",
+      "study": "F",
+      "title": "讲桌与黑板",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "79f7659915f17e10b40efd6d041f4bd9bb6090a193579221fcae068090f1cc55",
+      "channelDeltaPeak": 121,
+      "channelDeltaMean": 15.8943,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.464
+    },
+    {
+      "key": "23_Notebook",
+      "study": "F",
+      "title": "翻开的练习册",
+      "size": [
+        2560,
+        1600
+      ],
+      "mode": "RGB",
+      "sha256": "692019be962c8d6df47d67c753432205820868ce38d60c2ea009bddce8551af5",
+      "channelDeltaPeak": 102,
+      "channelDeltaMean": 16.2768,
+      "embeddedSize": [
+        1536,
+        960
+      ],
+      "meanPreviewError": 0.411
+    }
+  ],
+  "fonts": {
+    "YZStudyGothic": {
+      "embeddedFileMatches": true,
+      "uniqueCharacters": 54,
+      "missing": []
+    },
+    "YZStudyMing": {
+      "embeddedFileMatches": true,
+      "uniqueCharacters": 47,
+      "missing": []
+    }
+  },
+  "viewerSha256": "719f461bb91e3ee2a82e1260114ccfb7b678e4b3f8e2a38882a352129a745bf7",
+  "geometry": {
+    "vertices": 1102603,
+    "indices": 2581728,
+    "evaluatedTriangles": 860576,
+    "meshInstances": 917,
+    "trianglesByExhibit": {
+      "A": 470200,
+      "B": 777888,
+      "C": 341704,
+      "D": 412540,
+      "E": 257080,
+      "F": 185044,
+      "0": 2444456
+    },
+    "embeddedDeflateBytes": 5155879,
+    "positionsNormalsMaterialsAndIndicesMatch": true,
+    "displayAndMaterials": {
+      "linearPaletteColours": 36,
+      "allLinearColoursMatch": true,
+      "affineProbes": 3692,
+      "maxAbsoluteError": 7.105427357601002e-15
+    }
+  },
+  "photoKeySha256": "b484e29dea074afebd37b494f426dcc77079ee3641abec16b339dc2244c95d54",
+  "guideSha256": "31d284e0bc79880168ccaa74d14cefeeedc469ce72636223c1fef38cd5f93c50",
+  "guidePrints": 36,
+  "guideSections": 19,
+  "exactPlayCards": true,
+  "campus": {
+    "vertices": 1952883,
+    "indices": 4169001,
+    "evaluatedTriangles": 1389667,
+    "meshInstances": 7084,
+    "trianglesByExhibit": {
+      "X": 10215083,
+      "0": 10215083
+    },
+    "embeddedDeflateBytes": 8608980,
+    "positionsNormalsMaterialsAndIndicesMatch": true,
+    "displayAndMaterials": {
+      "linearPaletteColours": 55,
+      "allLinearColoursMatch": true,
+      "affineProbes": 28340,
+      "maxAbsoluteError": 5.684341886080802e-14
+    }
+  },
+  "campusFontCoverage": {
+    "YZStudyGothic": {
+      "embeddedFileMatches": true,
+      "uniqueCharacters": 42,
+      "missing": []
+    },
+    "YZStudyMing": {
+      "embeddedFileMatches": true,
+      "uniqueCharacters": 47,
+      "missing": []
+    },
+    "YZCampusGothic": {
+      "embeddedFileMatches": true,
+      "uniqueCharacters": 58,
+      "missing": []
+    }
+  },
+  "playSha256": "90d8bc8021bb4fa4e45eb620967fe4165e8d7d7c6fb7fe6ec7edbc4ec8da4341",
+  "sunlight": {
+    "scheme": "X-depth16-v1",
+    "width": 2048,
+    "height": 2048,
+    "matrix": [
+      0.0021288340612689322,
+      -0.0008973761825944612,
+      -0.00048481571991754174,
+      0.0,
+      0.0,
+      0.001825048231649315,
+      -0.0010426227130397848,
+      0.0,
+      -0.001159011469077391,
+      -0.001648270991484914,
+      -0.0008904935330973547,
+      0.0,
+      1.2057326449643202e-05,
+      -0.03003579627215613,
+      0.017153350927130457,
+      1.0
+    ],
+    "glbSHA256": "9e8ed76b54766949c31e3bfd0f65922a8784a965adeb531ca73cc0fa6e7ea34e",
+    "depthSHA256": "5257b075fd6a2a103bea80efd80f5e151aa7fef4491a47047b8b19995ffd08e2",
+    "triangles": 10215083,
+    "coveredPixels": 987378,
+    "encodedBytes": 611646
+  },
+  "plantLevels": {
+    "glbSHA256": "9e8ed76b54766949c31e3bfd0f65922a8784a965adeb531ca73cc0fa6e7ea34e",
+    "meshes": 19,
+    "plants": 2997,
+    "full": 7760024,
+    "middle": 2438944,
+    "distant": 896194,
+    "bytes": 165399,
+    "indicesMatchSourceRanges": true,
+    "onlyGardenMeshes": true
+  },
+  "sharedCampusGeometry": true,
+  "playRooms": {
+    "E": {
+      "vertices": 133892,
+      "indices": 471276,
+      "evaluatedTriangles": 157092,
+      "meshInstances": 82,
+      "trianglesByExhibit": {
+        "E": 257080,
+        "0": 257080
+      },
+      "embeddedDeflateBytes": 451982,
+      "positionsNormalsMaterialsAndIndicesMatch": true,
+      "displayAndMaterials": {
+        "linearPaletteColours": 18,
+        "allLinearColoursMatch": true,
+        "affineProbes": 332,
+        "maxAbsoluteError": 0.0
+      }
+    },
+    "F": {
+      "vertices": 106991,
+      "indices": 266712,
+      "evaluatedTriangles": 88904,
+      "meshInstances": 153,
+      "trianglesByExhibit": {
+        "F": 185044,
+        "0": 185044
+      },
+      "embeddedDeflateBytes": 440083,
+      "positionsNormalsMaterialsAndIndicesMatch": true,
+      "displayAndMaterials": {
+        "linearPaletteColours": 25,
+        "allLinearColoursMatch": true,
+        "affineProbes": 616,
+        "maxAbsoluteError": 1.1102230246251565e-16
+      }
+    }
+  },
+  "packedActorSha256": "15d2bc9bdc7caeaec4429d6c229ad96b0532cb74ab06ff859f3cb80ab17c36e6",
+  "playCards": 16
+}

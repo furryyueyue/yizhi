@@ -1,0 +1,16 @@
+{
+  "blender": "4.3.2",
+  "source": "Xiaoyan.blend",
+  "sourceSHA256": "978dc5c224cb3137ec0cec9b61fd901f7a8f10602803bfdf805971030687ce31",
+  "artistCameras": [
+    "Front",
+    "Reverse"
+  ],
+  "standalone": true,
+  "file": "Xiaoyan.glb",
+  "sha256": "15d2bc9bdc7caeaec4429d6c229ad96b0532cb74ab06ff859f3cb80ab17c36e6",
+  "nodes": 14,
+  "hierarchyMatch": true,
+  "maxWorldMatrixError": 0.0,
+  "triangles": 33696
+}

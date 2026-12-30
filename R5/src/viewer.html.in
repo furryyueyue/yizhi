@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f8f5">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>白檐之间 · 一职校园日光版</title>
+<style>@@CSS@@</style>
+<noscript><style>html,body,#app,#main,#content,#stage,#plates,#plates figure{display:block!important;height:auto!important;overflow:visible!important}#plates figure{width:100%;margin:20px 0}#plates img{width:100%}#plates figcaption{display:block!important}#nav,#modes,#switch,#controls,#expand,#caption,#film,#foot,#tips{display:none!important}</style></noscript>
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="i-picture" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m4 18 5-4 3 2 4.8-5 4.1 4"/></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Z M3 7l9 5 9-5M12 12v10"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9a8.2 8.2 0 1 1-.1 5M4 4v5h5"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+ <symbol id="i-exit" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></symbol>
+</defs>
+</svg>
+<div id="app">
+<header>
+<div class="brand">
+<svg class="mark" aria-hidden="true" viewBox="0 0 54 46"><path d="M2 6h50v3H2zM2 10h3v14H2zm7 0h3v14H9zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm6 0h2v14h-2zM2 26h50v2H2zM8 29h3v12H8zm7 0h3v12h-3zm21 0h3v12h-3zm7 0h3v12h-3z" fill="currentColor"/><path d="M23 41V31h8v10" fill="#a64830"/></svg>
+<div class="brandtext"><h1>白檐之间</h1><div class="subtitle">一职 · 校园日光研究</div></div>
+</div>
+<div id="modes" role="group" aria-label="浏览模式">
+ <button id="galleryMode" aria-pressed="true"><svg><use href="#i-picture"/></svg>实渲图集</button>
+ <button id="modelMode" aria-pressed="false"><svg><use href="#i-box"/></svg>三维模型</button>
+</div>
+</header>
+<noscript>脚本未开启，以下为全部实渲图。请在支持 WebGL 2 的浏览器中打开 HTML 来旋转展台。</noscript>
+<main id="main">
+<aside id="nav">
+  <div class="rail-title"><span>模型目录</span><span class="small">INDEX</span></div>
+  <nav id="chapters" aria-label="选择模型"></nav>
+  <div id="foot"><div class="small">YIZHI &nbsp; / &nbsp; DAYLIGHT STUDIES</div>
+   <p>校园为艺术化构图，未按真实校区测绘。食堂与教室是独立虚构样板。</p>
+  </div>
+</aside>
+<section id="content" aria-label="当前展品">
+<div id="stage">
+  <div id="plates">@@FIGURES@@</div>
+  <canvas id="orbit" hidden tabindex="0" aria-label="三维模型。拖动旋转，滚轮缩放，按数字零复位。"></canvas>
+  <div id="progress" hidden role="status" aria-live="polite"></div>
+  <button id="expand" class="round ghost" aria-label="展开查看" title="展开查看"><svg><use href="#i-full"/></svg></button>
+  <div id="floatArrows" hidden>
+   <button class="round ghost" aria-label="上一项" id="fprev"><svg><use href="#i-left"/></svg></button>
+   <button class="round ghost" aria-label="缩小图像" id="imgMinus"><svg><use href="#i-minus"/></svg></button>
+   <button class="ghost" aria-label="图像复位" id="imgFit">100%</button>
+   <button class="round ghost" aria-label="放大图像" id="imgPlus"><svg><use href="#i-plus"/></svg></button>
+   <button class="round ghost" aria-label="下一项" id="fnext"><svg><use href="#i-right"/></svg></button>
+  </div>
+  <div id="expandedControls"></div>
+</div>
+<div id="caption">
+ <div id="copy" aria-live="polite" aria-atomic="true"><div id="eyebrow"></div><h2 id="title"></h2><p id="note"></p></div>
+ <div id="switch"><span id="counter"></span>
+ <button class="round" id="prev" aria-label="上一张" title="上一张"><svg><use href="#i-left"/></svg></button>
+ <button class="round" id="next" aria-label="下一张" title="下一张"><svg><use href="#i-right"/></svg></button>
+ </div>
+</div>
+<nav id="film" aria-label="全部渲染图"></nav>
+<div id="dock">
+ <div id="controls" hidden>
+ <div class="views" role="group" aria-label="三维角度">
+  <button data-view="angle">斜视</button><button data-view="front">正视</button><button data-view="high">俯看</button>
+ </div>
+ <span id="tips">拖动旋转 · 滚轮或双指缩放</span>
+ <div class="tools">
+ <button id="out" aria-label="缩小" title="缩小"><svg><use href="#i-minus"/></svg></button>
+ <button id="reset" aria-label="复位" title="复位"><svg><use href="#i-fit"/></svg></button>
+ <button id="in" aria-label="放大" title="放大"><svg><use href="#i-plus"/></svg></button>
+ </div></div>
+</div>
+<div id="fallback" role="status" hidden></div>
+</section>
+</main>
+<div id="mobilefoot"><div id="hint">左右滑动切图，轻触展开后可双指放大。</div>展台为艺术化陈列，食堂与教室是独立虚构样板。</div>
+</div>
+<script type="application/json" id="sections">@@SECTIONS@@</script>
+<script type="application/octet-stream" data-model id="xdata">@@XCAMPUS@@</script>
+<script type="application/octet-stream" data-model id="meshdata">@@MESH@@</script>
+<script type="x-shader/x-vertex" id="vshader">@@VERTEX@@</script>
+<script type="x-shader/x-fragment" id="fshader">@@FRAGMENT@@</script>
+<script>
+'use strict';
+@@ORBIT@@
+@@APP@@
+</script>
+</body>
+</html>

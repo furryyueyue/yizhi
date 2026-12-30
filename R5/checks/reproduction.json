@@ -1,0 +1,92 @@
+{
+  "scope": "scene, instance, material and triangle positions with winding. Does not test normals or pixels.",
+  "localPositionTolerance": 0.0001,
+  "matchedCampusMatrices": 7452,
+  "matchedCameras": 36,
+  "groupMetrics": true,
+  "controllerTestResultsEqual": true,
+  "sceneConfigMatches": true,
+  "files": [
+    {
+      "file": "Yizhi-Campus-R5.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 1389667,
+      "comparedWithinTolerance": 742,
+      "maxLocalCornerDistance": 3.814697265625e-06,
+      "sourceSHA256": "9e8ed76b54766949c31e3bfd0f65922a8784a965adeb531ca73cc0fa6e7ea34e",
+      "rebuildSHA256": "70d35bfc39e98fac24a29544f6d12e4fcb824676362a0005955f655e7b1468a1"
+    },
+    {
+      "file": "Yizhi-Daylight.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 860576,
+      "comparedWithinTolerance": 742,
+      "maxLocalCornerDistance": 3.814697265625e-06,
+      "sourceSHA256": "01f7b2fe2b0d3bfc67c60a170bf06c8848a4b66f7a4e6c45758e6eb4ad4dd37e",
+      "rebuildSHA256": "11bc839889dcc6488358e635c95f0f0593b7a4c88e0118eaa9baddac9763f7fd"
+    },
+    {
+      "file": "Xiaoyan.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 33696,
+      "comparedWithinTolerance": 117,
+      "maxLocalCornerDistance": 5.960464477539063e-08,
+      "sourceSHA256": "15d2bc9bdc7caeaec4429d6c229ad96b0532cb74ab06ff859f3cb80ab17c36e6",
+      "rebuildSHA256": "bcd8f11679bed11751ef8a607168b79341ba83be4affddba159d3c1543e9c61a"
+    },
+    {
+      "file": "A-Bridge.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 263576,
+      "comparedWithinTolerance": 0,
+      "maxLocalCornerDistance": 0.0,
+      "sourceSHA256": "de2d219d879a90c1f6d12a08242f9a4dc40193f6c288efacbddbafcd7f1aec8d",
+      "rebuildSHA256": "f8022c609e1d63a8f51480f8a5558e793a937b92fa4301d493c24db15ef5a76e"
+    },
+    {
+      "file": "B-Arcade.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 251240,
+      "comparedWithinTolerance": 351,
+      "maxLocalCornerDistance": 1.922192036699903e-06,
+      "sourceSHA256": "7df0d9894afbdc119cf6c2ae7af4bbdcf1c83dea36deede146758ba2b6aab97f",
+      "rebuildSHA256": "c81321611c73a900254f216c0701d449fa27904239a76774500134fd09896bb6"
+    },
+    {
+      "file": "C-Crescent.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 218624,
+      "comparedWithinTolerance": 391,
+      "maxLocalCornerDistance": 3.814697265625e-06,
+      "sourceSHA256": "a74ca8f5016b96a34aa82c160f5f01a2e756f61534a77b668c1376e4520fd550",
+      "rebuildSHA256": "f91715d75d748362710c1f142efc836801584ae2cb08b054251f45daf9ab0760"
+    },
+    {
+      "file": "D-Hall.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 181980,
+      "comparedWithinTolerance": 0,
+      "maxLocalCornerDistance": 0.0,
+      "sourceSHA256": "628a839d997d30597b08c6f975618dae69e185a156ff3b27a57581655b3fb22b",
+      "rebuildSHA256": "58b71ccf71737697ef86c9a3205646f9c3c26a130b875a566437fed1a4138d1e"
+    },
+    {
+      "file": "E-Dining-fiction.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 157092,
+      "comparedWithinTolerance": 0,
+      "maxLocalCornerDistance": 0.0,
+      "sourceSHA256": "76116bcf1fe02b6569650e1152aae0d1f967c2e73c2d2aeb97d01cf6bbb15582",
+      "rebuildSHA256": "fd35e2b66fc3578ada3522326f41274a8636947fd6b2dad710d11e4ff0ab7e67"
+    },
+    {
+      "file": "F-Classroom-fiction.glb",
+      "structureMatches": true,
+      "uniqueMeshTriangles": 88904,
+      "comparedWithinTolerance": 0,
+      "maxLocalCornerDistance": 0.0,
+      "sourceSHA256": "8cff3ed7278132c664431762b6077c088d92d916bd3a2190eb6bb7f9caec29e7",
+      "rebuildSHA256": "47171f27f0104562112ab3ea40cc0e99bfd2560197cbbcd381949c2648e0d4b1"
+    }
+  ]
+}

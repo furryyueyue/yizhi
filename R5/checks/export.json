@@ -1,0 +1,82 @@
+{
+  "blender": "4.3.2",
+  "files": [
+    {
+      "name": "A-Bridge.glb",
+      "bytes": 11495088,
+      "roots": 1,
+      "nodes": 235,
+      "uniqueMeshes": 93,
+      "trianglesInMeshLibrary": 263576,
+      "trianglesWithInstances": 470200,
+      "materials": 19,
+      "sha256": "de2d219d879a90c1f6d12a08242f9a4dc40193f6c288efacbddbafcd7f1aec8d"
+    },
+    {
+      "name": "B-Arcade.glb",
+      "bytes": 10600704,
+      "roots": 1,
+      "nodes": 334,
+      "uniqueMeshes": 81,
+      "trianglesInMeshLibrary": 251240,
+      "trianglesWithInstances": 777888,
+      "materials": 19,
+      "sha256": "7df0d9894afbdc119cf6c2ae7af4bbdcf1c83dea36deede146758ba2b6aab97f"
+    },
+    {
+      "name": "C-Crescent.glb",
+      "bytes": 9161600,
+      "roots": 1,
+      "nodes": 130,
+      "uniqueMeshes": 80,
+      "trianglesInMeshLibrary": 218624,
+      "trianglesWithInstances": 341704,
+      "materials": 21,
+      "sha256": "a74ca8f5016b96a34aa82c160f5f01a2e756f61534a77b668c1376e4520fd550"
+    },
+    {
+      "name": "D-Hall.glb",
+      "bytes": 8143480,
+      "roots": 1,
+      "nodes": 97,
+      "uniqueMeshes": 48,
+      "trianglesInMeshLibrary": 181980,
+      "trianglesWithInstances": 412540,
+      "materials": 23,
+      "sha256": "628a839d997d30597b08c6f975618dae69e185a156ff3b27a57581655b3fb22b"
+    },
+    {
+      "name": "E-Dining-fiction.glb",
+      "bytes": 3849872,
+      "roots": 1,
+      "nodes": 101,
+      "uniqueMeshes": 54,
+      "trianglesInMeshLibrary": 157092,
+      "trianglesWithInstances": 257080,
+      "materials": 18,
+      "sha256": "76116bcf1fe02b6569650e1152aae0d1f967c2e73c2d2aeb97d01cf6bbb15582"
+    },
+    {
+      "name": "F-Classroom-fiction.glb",
+      "bytes": 3212508,
+      "roots": 1,
+      "nodes": 191,
+      "uniqueMeshes": 61,
+      "trianglesInMeshLibrary": 88904,
+      "trianglesWithInstances": 185044,
+      "materials": 25,
+      "sha256": "8cff3ed7278132c664431762b6077c088d92d916bd3a2190eb6bb7f9caec29e7"
+    },
+    {
+      "name": "Yizhi-Daylight.glb",
+      "bytes": 31309428,
+      "roots": 6,
+      "nodes": 1088,
+      "uniqueMeshes": 402,
+      "trianglesInMeshLibrary": 860576,
+      "trianglesWithInstances": 2444456,
+      "materials": 36,
+      "sha256": "01f7b2fe2b0d3bfc67c60a170bf06c8848a4b66f7a4e6c45758e6eb4ad4dd37e"
+    }
+  ]
+}

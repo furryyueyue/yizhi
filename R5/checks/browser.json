@@ -1,0 +1,140 @@
+{
+  "file": "Yizhi-Daylight-Offline.html",
+  "sha256": "719f461bb91e3ee2a82e1260114ccfb7b678e4b3f8e2a38882a352129a745bf7",
+  "offline": true,
+  "entry": "File API, local input → Blob URL, no server",
+  "directFileSchemeTested": false,
+  "physicalPhoneTested": false,
+  "chromium": "156.0.8078.79",
+  "gallery": [
+    "X01_Campus",
+    "X15_Sweep",
+    "X08_Gates",
+    "X16_Ground",
+    "X03_Teaching",
+    "X09_Arcades",
+    "X14_Wings",
+    "X04_Living",
+    "X13_Loggia",
+    "X07_Craft",
+    "X11_Terrace",
+    "X02_Garden",
+    "X06_Oval",
+    "X12_Park",
+    "X17_Roof",
+    "X05_Field",
+    "X10_Ball",
+    "X18_Hoop",
+    "X19_Volley",
+    "X20_Diagonal",
+    "X21_Halls",
+    "X22_Workshop",
+    "X23_South",
+    "X24_Courts",
+    "X25_Upper",
+    "X26_West",
+    "X27_East",
+    "X28_Auto",
+    "X29_Car",
+    "X30_Labs",
+    "X31_Info",
+    "X32_Suite",
+    "X33_Shade",
+    "X34_Street",
+    "X35_Concrete",
+    "X36_Promenade",
+    "00_Collection",
+    "01_Bridge",
+    "19_Elevation",
+    "02_Fins",
+    "15_Piers",
+    "03_Wall",
+    "04_Court",
+    "05_Arcade",
+    "20_Columns",
+    "06_Towers",
+    "07_Crescent",
+    "21_Curve",
+    "08_Louvres",
+    "16_Stair",
+    "09_Hall",
+    "10_Courtline",
+    "11_Dining",
+    "12_DiningCut",
+    "17_Service",
+    "22_Tray",
+    "13_Classroom",
+    "14_ClassCut",
+    "18_Lesson",
+    "23_Notebook"
+  ],
+  "viewportSweep": [
+    [
+      320,
+      640
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      430,
+      932
+    ],
+    [
+      590,
+      1280
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      900,
+      700
+    ],
+    [
+      901,
+      700
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      930
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "trianglesDrawn": {
+    "F": 185044,
+    "A": 470200,
+    "B": 777888,
+    "C": 341704,
+    "D": 412540,
+    "E": 257080,
+    "0": 2444456,
+    "X": 10215083
+  },
+  "touchEmulation": "390×844, tap, expand, zoom, reset, 2D and 3D switches",
+  "noWebGLGalleryFallback": true,
+  "noScriptReadablePlates": 60,
+  "externalRequests": 0,
+  "errors": []
+}

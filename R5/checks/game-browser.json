@@ -1,0 +1,118 @@
+{
+  "file": "Yizhi-Daylight-Play.html",
+  "sha256": "90d8bc8021bb4fa4e45eb620967fe4165e8d7d7c6fb7fe6ec7edbc4ec8da4341",
+  "entry": "local file picker → Blob URL",
+  "directFileSchemeTested": false,
+  "physicalPhoneTested": false,
+  "offline": true,
+  "chromium": "156.0.8078.79",
+  "cover": {
+    "width": 1140,
+    "height": 729,
+    "sha256": "4793b8abd813fb2dc24def56b09765fc474d50d93adccd60ed2ce38769f4f3b9",
+    "contrast": 56.81
+  },
+  "campusSun": "embedded",
+  "start": {
+    "width": 900,
+    "height": 580,
+    "sha256": "fe2b2a0c25b9734741adf724d56edfa985ba46dda6eb3aac46612a58f80d0ff2",
+    "contrast": 53.34
+  },
+  "treeSetting": {
+    "switchVerified": true,
+    "startingVisible": 1603605,
+    "startingAdaptive": 682399,
+    "byLevel": [
+      3,
+      20,
+      411
+    ],
+    "photoUsesFullGeometry": true
+  },
+  "cleanPhoto": {
+    "width": 900,
+    "height": 580,
+    "sha256": "38db89320511da0a89cdf71bdf1772636de54bc4d9c31a60c8bef1726f5d6414",
+    "contrast": 43.17
+  },
+  "overview": {
+    "width": 900,
+    "height": 580,
+    "sha256": "78e94dbf88f213599ee6a558cd5a680029a93361f565719291af7983d1bb9a87",
+    "contrast": 41.22
+  },
+  "book": {
+    "width": 900,
+    "height": 580,
+    "sha256": "c666ac85d1c347e2028839cdc34b3379329d466e8f42ed843379b2f6b8042f60",
+    "contrast": 75.82
+  },
+  "roomE": {
+    "width": 900,
+    "height": 580,
+    "sha256": "4b96dff7dea3ef4072f1588facab29a0d6449cbd81d1443af6e6d993abf426b9",
+    "contrast": 53.43
+  },
+  "roomF": {
+    "width": 900,
+    "height": 580,
+    "sha256": "e3eb7124123dd9a837bbbe6d4797efb944e524f8efdef8435c57fb33e6de2a58",
+    "contrast": 59.21
+  },
+  "desktop": {
+    "viewports": 10,
+    "runJumpPickup": true,
+    "viewModes": 3,
+    "dragWheel": true,
+    "albumMatchedDownload": true,
+    "rooms": [
+      "E",
+      "F"
+    ],
+    "externalBookmarks": 14,
+    "progressExport": true,
+    "returnToCover": true
+  },
+  "phoneCover": {
+    "width": 390,
+    "height": 844,
+    "sha256": "6dcc51e66488cbbc100d9275f762b1720e9172efdaed72a8ee01e79e3b4e9453",
+    "contrast": 62.23
+  },
+  "phone": {
+    "width": 390,
+    "height": 844,
+    "sha256": "9ae635c10556cdc0ed1bfce69eb7a0b6ae9a30f51b18a2e4644a550ae0eab52e",
+    "contrast": 51.58
+  },
+  "phoneOverview": {
+    "width": 390,
+    "height": 844,
+    "sha256": "e52dc798597ab7cf1d2f3fe9f89dc12fc9d2ab90c76113e7a800c9767ff65d1d",
+    "contrast": 40.85
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "sha256": "5560f241ecfcdd556bcdab108b8bb812c454d879f02276b4f77c86e97042d189",
+    "contrast": 55.31
+  },
+  "touchSun": "embedded",
+  "touch": {
+    "emulatedOnly": true,
+    "simultaneousSticks": true,
+    "jump": true,
+    "helpReset": true,
+    "unobstructedOverview": true,
+    "viewSwitch": true,
+    "portraitAndLandscape": true,
+    "progressCrossContext": true,
+    "rejectInvalidSave": true,
+    "returnToCampus": true
+  },
+  "noWebGLPreviews": true,
+  "externalRequests": [],
+  "errors": [],
+  "scope": "all"
+}

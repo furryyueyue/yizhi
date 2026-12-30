@@ -1,0 +1,147 @@
+{
+  "file": "Yizhi-Daylight.blend",
+  "sha256": "038f8f175a4603292561ee0d9aea5a4a1cea85a1ebd7dabc62a9473da7a97411",
+  "blender": "4.3.2",
+  "initialScene": "0 · 白檐之间 / Exhibition",
+  "initialCamera": "00_Collection",
+  "scenes": [
+    {
+      "code": "0",
+      "scene": "0 · 白檐之间 / Exhibition",
+      "modelObjects": 6,
+      "meshObjects": 0,
+      "editableText": 0,
+      "cameraFrames": {
+        "00_Collection": 1
+      }
+    },
+    {
+      "code": "A",
+      "scene": "A · 门楼 / The bridge",
+      "modelObjects": 235,
+      "meshObjects": 198,
+      "editableText": 9,
+      "cameraFrames": {
+        "01_Bridge": 1,
+        "02_Fins": 19,
+        "03_Wall": 37,
+        "19_Elevation": 55,
+        "A_reverse": 73,
+        "15_Piers": 91
+      }
+    },
+    {
+      "code": "B",
+      "scene": "B · 白廊 / The open court",
+      "modelObjects": 334,
+      "meshObjects": 274,
+      "editableText": 3,
+      "cameraFrames": {
+        "04_Court": 1,
+        "05_Arcade": 19,
+        "06_Towers": 37,
+        "20_Columns": 55,
+        "B_axis": 73,
+        "B_sky": 91,
+        "B_light": 109
+      }
+    },
+    {
+      "code": "C",
+      "scene": "C · 弧楼 / The crescent",
+      "modelObjects": 130,
+      "meshObjects": 105,
+      "editableText": 5,
+      "cameraFrames": {
+        "07_Crescent": 1,
+        "08_Louvres": 19,
+        "21_Curve": 37,
+        "16_Stair": 55,
+        "C_corner": 73
+      }
+    },
+    {
+      "code": "D",
+      "scene": "D · 风雨操场 / The hall",
+      "modelObjects": 97,
+      "meshObjects": 86,
+      "editableText": 2,
+      "cameraFrames": {
+        "09_Hall": 1,
+        "10_Courtline": 19,
+        "D_west": 37
+      }
+    },
+    {
+      "code": "E",
+      "scene": "E · 食堂 · 虚构 / Dining study",
+      "modelObjects": 101,
+      "meshObjects": 72,
+      "editableText": 10,
+      "cameraFrames": {
+        "11_Dining": 1,
+        "12_DiningCut": 19,
+        "17_Service": 37,
+        "E_table": 55,
+        "22_Tray": 73
+      }
+    },
+    {
+      "code": "F",
+      "scene": "F · 教室 · 虚构 / Classroom study",
+      "modelObjects": 191,
+      "meshObjects": 147,
+      "editableText": 6,
+      "cameraFrames": {
+        "13_Classroom": 1,
+        "14_ClassCut": 19,
+        "18_Lesson": 37,
+        "F_notebook": 55,
+        "23_Notebook": 73
+      }
+    }
+  ],
+  "mainPlates": [
+    "00_Collection",
+    "01_Bridge",
+    "02_Fins",
+    "03_Wall",
+    "04_Court",
+    "05_Arcade",
+    "06_Towers",
+    "07_Crescent",
+    "08_Louvres",
+    "09_Hall",
+    "10_Courtline",
+    "11_Dining",
+    "12_DiningCut",
+    "13_Classroom",
+    "14_ClassCut",
+    "15_Piers",
+    "16_Stair",
+    "17_Service",
+    "18_Lesson",
+    "19_Elevation",
+    "20_Columns",
+    "21_Curve",
+    "22_Tray",
+    "23_Notebook"
+  ],
+  "packedFonts": {
+    "YZStudyGothic": {
+      "bytes": 47352,
+      "sha256": "16fe1de62445e26a0fd451a7c3db9ef597861116f1dfb65d5c4baf509f68a144",
+      "characters": " /01234ABCDEFGHILMNOPRSTU一具品回场堂室市廊弧操收教果校楼汤点热白职菜蔬门雨面风食餐"
+    },
+    "YZStudyMing": {
+      "bytes": 69120,
+      "sha256": "d4f0fd1d1f4529993005beb27a2abe03d082c93810cb35cf611911c69435e464",
+      "characters": " /业主义价会何信值公几友和善国场存富平廊强心操敬文明核正民治法爱由白社等自观视诚谐远透雨风高"
+    }
+  },
+  "materials": 45,
+  "achromatic": false,
+  "externalLibraries": 0,
+  "images": 0,
+  "cameraMarkersTested": 32
+}

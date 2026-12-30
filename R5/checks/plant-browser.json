@@ -1,0 +1,38 @@
+{
+  "file": "Yizhi-Daylight-Play.html",
+  "sha256": "90d8bc8021bb4fa4e45eb620967fe4165e8d7d7c6fb7fe6ec7edbc4ec8da4341",
+  "chromium": "156.0.8078.79",
+  "offline": true,
+  "physicalPhoneTested": false,
+  "errors": [],
+  "externalRequests": [],
+  "method": "Same viewpoint, two in-game setting choices. Compares centre band of two browser captures, including animated paper planes.",
+  "views": [
+    {
+      "card": "P",
+      "automatic": 293803,
+      "original": 707857,
+      "plantsByLevel": [
+        1,
+        37,
+        146
+      ],
+      "sameCamera": true,
+      "meanChannelDifference": 3.187,
+      "fractionDifferentAt32": 0.03085
+    },
+    {
+      "card": "R",
+      "automatic": 695253,
+      "original": 1374677,
+      "plantsByLevel": [
+        1,
+        20,
+        315
+      ],
+      "sameCamera": true,
+      "meanChannelDifference": 0.705,
+      "fractionDifferentAt32": 0.00717
+    }
+  ]
+}

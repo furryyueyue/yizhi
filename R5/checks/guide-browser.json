@@ -1,0 +1,80 @@
+{
+  "file": "Yizhi-Daylight-Lookbook.html",
+  "sha256": "31d284e0bc79880168ccaa74d14cefeeedc469ce72636223c1fef38cd5f93c50",
+  "entry": "local file picker → Blob URL",
+  "offline": true,
+  "externalRequests": [],
+  "errors": [],
+  "directFileSchemeTested": false,
+  "physicalPhoneTested": false,
+  "chromium": "156.0.8078.79",
+  "screenHashes": {
+    "front.png": "9f339b6ffcc355bb208f072ca65c599a930f50085b551341e39cc04c92ce384e",
+    "group-8.png": "ba0a37df0d947a3ae91350cea2011af97ad3207fb1f7eb5b2921bf210d008897",
+    "group-9.png": "c1a2b7afa87513c12edcc0fdec15ee77992c7dd7871c2c071873805b286e293b",
+    "group-16.png": "550c4ef7409e3546e2c4c594a14d0a0ad483a82640759f3097b3b3a21f03dbfb",
+    "group-19.png": "26be54ad9f49c91caa08094b6abecae12624adc41defd67bc79d39eef5df4de4",
+    "portrait.png": "5d2731b16668a962c51c118285d625d386db88549ea225d49423209f24318c18",
+    "touch-south.png": "ee8dc3f8ba794c42c5e01731d657959fb8036cd1638f45b34a9ce4b78185e90e"
+  },
+  "noWebGL": true,
+  "disabledScriptPrints": 36,
+  "interactivePrints": 36,
+  "zones": 19,
+  "sizes": [
+    [
+      320,
+      568
+    ],
+    [
+      350,
+      725
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      430,
+      940
+    ],
+    [
+      540,
+      800
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      806,
+      540
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "tapAndZoom": true,
+  "switchViews": true
+}

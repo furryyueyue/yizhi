@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f3efe6">
+<title>一职校园 · 白檐拾光 · 日光版</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="fold" viewBox="0 0 36 34"><path fill="#e35529" d="M.3 12.8 35.7 1 24.2 32.5 15 22.4 9.9 28.7l.2-10z"/><path fill="#ffb575" d="M.3 12.8 35.7 1 10.1 18.7z"/><path fill="#a52d1f" d="M9.9 28.7 10.1 18.7 35.7 1 15 22.4z"/><path fill="#f48848" d="M9.9 28.7 15 22.4 16.8 24.4z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+ <symbol id="jumpIcon" viewBox="0 0 24 24"><path d="M12 16V3M5 10l7-7 7 7M4 19q8 3 16 0"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+ <symbol id="resetIcon" viewBox="0 0 24 24"><path d="M4 6v6h6M4.1 11a8 8 0 1 1 1.2 5"/></symbol>
+ <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12c4.9-9.3 15.4-9.3 20 0-4.6 9.3-15.1 9.3-20 0Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+ <symbol id="bird" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+ <symbol id="lens" viewBox="0 0 24 24"><path d="M3.8 6.9h3L9 4h6l2.2 2.9h3A1.8 1.8 0 0 1 22 8.7V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8.7a1.8 1.8 0 0 1 1.8-1.8Z"/><circle cx="12" cy="13" r="4.1"/></symbol>
+ <symbol id="pic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2.4"/><circle cx="8.4" cy="10" r="1.7"/><path d="M5 19l5-4 2 1 4-4 5 4"/></symbol>
+ <symbol id="ask" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9.6c.6-4.4 7.2-3.8 6.1.5-.3 1.5-3.1 1.9-3.1 4M12 17h.01" stroke-width="2.1"/></symbol>
+ <symbol id="fit" viewBox="0 0 24 24"><path d="M9 4H4v5M4 15v5h5M15 20h5v-5M20 9V4h-5"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="roll" viewBox="0 0 24 24"><path d="M8 5l7 7-7 7M15 5l7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="aim" viewBox="0 0 24 24"><path d="m12 2 8 19-8-4-8 4z" fill="currentColor"/></symbol>
+</svg>
+<main id="app">
+ <canvas id="world" aria-label="校园日光模型交互画面" tabindex="0"></canvas>
+ <section id="cover" aria-labelledby="mainTitle">
+  <img id="hero" src="@@COVER@@" alt="背着相机的小檐站在市一职校门楼前">
+  <div class="wash"></div>
+  <header><div class="brand"><svg class="plane"><use href="#fold"/></svg><span>一职校园</span><i></i><small>日光漫游</small></div>
+   <div class="actions"><button data-open="instructions"><svg><use href="#ask"/></svg>玩法</button><button class="expand icon" aria-label="切换全屏"><svg><use href="#fit"/></svg></button></div>
+  </header>
+  <div id="intro">
+    <div class="overline"><b></b>校园采风手记 <span>01</span></div>
+    <h1 id="mainTitle"><span>白檐</span><span>拾光</span></h1>
+    <p>和小檐一起，捡起校园里的<span class="nowrap"> 48 架纸飞机。</span><br>在喜欢的地方，留下一张照片。</p>
+    <div class="playrow"><button id="begin" aria-live="polite"><span>开始漫游</span><svg><use href="#arrow"/></svg></button><button class="imageLink" data-open="spots"><svg><use href="#grid"/></svg>取景册</button></div>
+    <div id="message" role="status"></div>
+  </div>
+  <footer><span>艺术化校园 <i></i> 虚构漫游空间</span><span class="off"><b></b> 离线版</span></footer>
+ </section>
+ <section id="hud" hidden aria-label="漫游控制">
+  <div class="topbar">
+   <div class="corner"><button id="places" data-open="spots" class="onGlass" aria-label="打开取景册 M"><svg><use href="#grid"/></svg><strong id="name">行政楼</strong><kbd>M</kbd></button>
+     <button id="score" class="onGlass" data-open="collection" aria-label="纸飞机收集册"><svg class="plane"><use href="#fold"/></svg><span id="tally">00</span><em>/ 48</em></button>
+   </div>
+   <div class="controls onGlass">
+    <button class="icon" id="view" title="切换人称 V" aria-label="切换人称 V"><svg><use href="#eye"/></svg><span id="perspective">三</span></button>
+    <button class="icon" id="high" title="全景 F" aria-label="全景 F"><svg><use href="#bird"/></svg></button>
+    <button class="icon" id="reset" title="回到取景点 R" aria-label="回到取景点 R"><svg><use href="#resetIcon"/></svg></button>
+    <i></i>
+    <button class="icon" id="albumButton" data-open="album" title="本次相册" aria-label="本次相册"><svg><use href="#pic"/></svg><b></b></button>
+    <button class="icon" id="help" data-open="instructions" title="玩法与设置 H" aria-label="玩法与设置 H"><svg><use href="#ask"/></svg></button>
+    <button class="icon expand" aria-label="全屏"><svg><use href="#fit"/></svg></button>
+   </div>
+  </div>
+  <button class="snap" id="snap" aria-label="拍照 P" title="拍摄不带界面的照片 P"><svg><use href="#lens"/></svg></button>
+  <div id="locator" aria-hidden="true"><svg id="bearing"><use href="#aim"/></svg><span id="hint"></span></div>
+  <div id="coach"><span><kbd>WASD</kbd> 移动</span><span><kbd>Shift</kbd> 跑</span><span><kbd>空格</kbd> 跳</span><span>拖动环视</span><span><kbd>V</kbd> 人称</span><span><kbd>P</kbd> 拍照</span></div>
+  <div id="touchLayer">
+    <div class="stick" id="leftStick" role="group" aria-label="左摇杆，移动"><b></b><i>移动</i></div>
+    <div class="stick" id="rightStick" role="group" aria-label="右摇杆，转动视角"><b></b><i>视角</i></div>
+    <button id="jump" aria-label="跳跃"><svg><use href="#jumpIcon"/></svg></button>
+    <button id="run" aria-label="切换跑步" aria-pressed="false"><svg><use href="#roll"/></svg>跑</button>
+  </div>
+  <div id="floating" hidden></div>
+  <div id="toast" role="status" hidden></div>
+  <div id="flash"></div>
+ </section>
+ <dialog id="panel" aria-labelledby="panelTitle">
+   <div class="bar"><h2 id="panelTitle"></h2><button id="close" class="icon" title="返回 Esc" aria-label="关闭面板"><svg><use href="#cross"/></svg></button></div>
+   <div class="scroll" id="scroll">
+     <article id="spots" hidden><p class="sub">前 14 处在同一座艺术化校园里。最后两处为独立虚构室内。</p><div class="grid" id="cards"></div></article>
+     <article id="collection" hidden><p id="status" class="sub"></p><div id="badges"></div>
+       <p class="fine" id="persistence"></p>
+       <div class="pair"><button id="store" class="dark">导出进度</button><button id="restore">读取进度</button><input id="pickup" hidden type="file" accept=".json,application/json"></div><p id="restoreMessage" role="status"></p>
+     </article>
+     <article id="album" hidden><p class="sub">相册保留本次漫游最近 12 张照片，关闭页面前请下载留念。</p><div id="pictures" class="grid"></div></article>
+     <article id="instructions" hidden>
+      <p class="sub">靠近橙色纸飞机即可收集。遇到飞得高的纸飞机，在它下面跳起来。</p>
+      <div id="quick"><button id="stickToggle">双摇杆</button><button id="hintToggle">方向提示</button><button id="gardenToggle" aria-pressed="true">简化远树</button><button id="helpReset" hidden>回到取景点</button><button class="expand">全屏</button></div>
+      <dl>
+       <dt>移动</dt><dd>WASD 或左摇杆。按住 Shift 跑步，空格跳跃。触屏可点「跑」切换。</dd>
+       <dt>看向四周</dt><dd>拖动画面、方向键或右摇杆。滚轮或双指缩放镜头。可双击画面锁定鼠标，Esc 释放。</dd>
+       <dt>切换视角</dt><dd>V 切换第一、第三人称。F 或图层键切换全景，用 WASD 拉近或旋转。触屏可用左摇杆或双指缩放，用右摇杆环绕。靠墙时镜头会自动收近。</dd>
+       <dt>取景与复位</dt><dd>按 M 或点左上角名称打开取景册。按 R 或在本页点「回到取景点」复位。进入食堂或教室后也从取景册返回校园。</dd>
+       <dt>远处树木</dt><dd>默认简化远处的树冠和灌木，靠近时自动恢复细节。关闭「简化远树」可始终显示完整枝叶。拍照始终保留全部细节。</dd>
+       <dt>拍照</dt><dd>P 或点相机拍照。取景时隐藏按钮和纸飞机。第一人称可拍无角色风景。可在相册里重新下载。</dd>
+       <dt>收藏</dt><dd>点飞机计数器，查看已收集的名字或导出进度。页面不联网。</dd>
+      </dl>
+      <p class="fine">《白檐拾光》以一职校园为灵感，按示意图重组建筑外观。比例、空地和活动范围经艺术处理，不能用于现实导航。食堂与教室是独立的原创室内场景。</p>
+      <div class="pair"><button class="dark" id="continue">返回</button><button id="home">回到封面</button></div>
+     </article>
+   </div>
+ </dialog>
+</main>
+<noscript>本地漫游需启用 JavaScript，并使用支持 WebGL 2 的浏览器。</noscript>
+<script id="cardsData" type="application/json">@@CARDS@@</script>
+<script id="set" type="application/json">@@PLAN@@</script>
+<script id="vshader" type="x-shader/x-vertex">@@VERT@@</script>
+<script id="fshader" type="x-shader/x-fragment">@@FRAG@@</script>
+<script id="skyvert" type="x-shader/x-vertex">@@SKYVERT@@</script>
+<script id="skyfrag" type="x-shader/x-fragment">@@SKYFRAG@@</script>
+<script id="actorvert" type="x-shader/x-vertex">@@ACTORVERT@@</script>
+<script id="actorfrag" type="x-shader/x-fragment">@@ACTORFRAG@@</script>
+<script type="application/octet-stream" data-model id="xdata">@@XDATA@@</script>
+<script type="application/octet-stream" data-model id="edata">@@EDATA@@</script>
+<script type="application/octet-stream" data-model id="fdata">@@FDATA@@</script>
+<script type="application/octet-stream" id="daylightDepth">@@SUN@@</script>
+<script type="application/octet-stream" id="gardenIndices">@@PLANTS@@</script>
+<script type="application/octet-stream" id="walker">@@WALKER@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

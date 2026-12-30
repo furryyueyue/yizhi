@@ -1,0 +1,822 @@
+{
+  "projects": [
+    {
+      "file": "Yizhi-Campus-R5.blend",
+      "blender": "4.3.2",
+      "externalMedia": {
+        "images": 0,
+        "libraries": 0,
+        "movieclips": 0,
+        "sounds": 0,
+        "volumes": 0,
+        "cache_files": 0
+      },
+      "packedFonts": {
+        "YZCampusGothic": "b41cf98d068dee702e3924a58d82826e6723c058b62630051cc4c41764c4fc45",
+        "YZStudyGothic": "16fe1de62445e26a0fd451a7c3db9ef597861116f1dfb65d5c4baf509f68a144",
+        "YZStudyMing": "d4f0fd1d1f4529993005beb27a2abe03d082c93810cb35cf611911c69435e464"
+      },
+      "cameras": {
+        "11_Dining": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "11_Dining · 虚构食堂 · 午间",
+          "frame": 1
+        },
+        "12_DiningCut": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "12_DiningCut · 虚构食堂 · 展开视角",
+          "frame": 19
+        },
+        "17_Service": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "17_Service · 虚构取餐台",
+          "frame": 37
+        },
+        "E_table": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "E_table · 虚构食堂 · 桌边",
+          "frame": 55
+        },
+        "22_Tray": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "22_Tray · 虚构食堂 · 两套餐具",
+          "frame": 73
+        },
+        "13_Classroom": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "13_Classroom · 虚构教室 · 几何课",
+          "frame": 1
+        },
+        "14_ClassCut": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "14_ClassCut · 虚构教室 · 展开视角",
+          "frame": 19
+        },
+        "18_Lesson": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "18_Lesson · 讲桌与黑板",
+          "frame": 37
+        },
+        "F_notebook": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "F_notebook · 桌上的习作",
+          "frame": 55
+        },
+        "23_Notebook": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "23_Notebook · 虚构教室 · 翻开的练习册",
+          "frame": 73
+        },
+        "X01_Campus": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X01_Campus · 一职全景",
+          "frame": 1
+        },
+        "X02_Garden": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X02_Garden · 岛与长岸",
+          "frame": 19
+        },
+        "X03_Teaching": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X03_Teaching · 五翼教学区",
+          "frame": 37
+        },
+        "X04_Living": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X04_Living · 成排阳台",
+          "frame": 55
+        },
+        "X05_Field": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X05_Field · 体育组团",
+          "frame": 73
+        },
+        "X06_Oval": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X06_Oval · 德修楼的弧面",
+          "frame": 91
+        },
+        "X07_Craft": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X07_Craft · 实训组团",
+          "frame": 109
+        },
+        "X08_Gates": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X08_Gates · 行政楼前广场",
+          "frame": 127
+        },
+        "X09_Arcades": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X09_Arcades · 白廊与庭院",
+          "frame": 145
+        },
+        "X10_Ball": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X10_Ball · 球场与体育馆",
+          "frame": 163
+        },
+        "X11_Terrace": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X11_Terrace · 弧楼与乐膳坊",
+          "frame": 181
+        },
+        "X12_Park": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X12_Park · 阶台与湖心",
+          "frame": 199
+        },
+        "X13_Loggia": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X13_Loggia · 阳台外侧",
+          "frame": 217
+        },
+        "X14_Wings": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X14_Wings · 教学楼与斜翼",
+          "frame": 235
+        },
+        "X15_Sweep": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X15_Sweep · 由下而上",
+          "frame": 253
+        },
+        "X16_Ground": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X16_Ground · 门前望楼",
+          "frame": 271
+        },
+        "X17_Roof": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X17_Roof · 岛上双檐",
+          "frame": 289
+        },
+        "X18_Hoop": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X18_Hoop · 篮架背板",
+          "frame": 307
+        },
+        "X19_Volley": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X19_Volley · 排球与小球场",
+          "frame": 325
+        },
+        "X20_Diagonal": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X20_Diagonal · 斜向双庭院",
+          "frame": 343
+        },
+        "X21_Halls": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X21_Halls · 餐厅和配套楼",
+          "frame": 361
+        },
+        "X22_Workshop": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X22_Workshop · 实训楼的高侧窗",
+          "frame": 379
+        },
+        "X23_South": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X23_South · 行政楼与实训区",
+          "frame": 397
+        },
+        "X24_Courts": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X24_Courts · 外廊铭牌",
+          "frame": 415
+        },
+        "X25_Upper": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X25_Upper · 上排生活楼",
+          "frame": 433
+        },
+        "X26_West": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X26_West · 滋膳坊与邻楼",
+          "frame": 451
+        },
+        "X27_East": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X27_East · 珍膳坊与配套楼",
+          "frame": 469
+        },
+        "X28_Auto": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X28_Auto · 圆形训练场",
+          "frame": 487
+        },
+        "X29_Car": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X29_Car · 练习车与锥桶",
+          "frame": 505
+        },
+        "X30_Labs": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X30_Labs · 机电楼与弧窗",
+          "frame": 523
+        },
+        "X31_Info": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X31_Info · 信息楼",
+          "frame": 541
+        },
+        "X32_Suite": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X32_Suite · 南端实训楼群",
+          "frame": 559
+        },
+        "X33_Shade": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X33_Shade · 日光里的教学楼",
+          "frame": 577
+        },
+        "X34_Street": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X34_Street · 树下的生活区",
+          "frame": 595
+        },
+        "X35_Concrete": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X35_Concrete · 水泥路的切缝",
+          "frame": 613
+        },
+        "X36_Promenade": {
+          "scene": "X · 白檐之间 · 校园整体 / Art campus",
+          "camera": "X36_Promenade · 环岸望亭",
+          "frame": 631
+        }
+      },
+      "autoScripts": 0,
+      "sha256": "834916e66b01b58b7bd74f94093cd424e6fe4c4c8e65f89621f19126d1140cef"
+    },
+    {
+      "file": "Yizhi-Daylight.blend",
+      "blender": "4.3.2",
+      "externalMedia": {
+        "images": 0,
+        "libraries": 0,
+        "movieclips": 0,
+        "sounds": 0,
+        "volumes": 0,
+        "cache_files": 0
+      },
+      "packedFonts": {
+        "YZStudyGothic": "16fe1de62445e26a0fd451a7c3db9ef597861116f1dfb65d5c4baf509f68a144",
+        "YZStudyMing": "d4f0fd1d1f4529993005beb27a2abe03d082c93810cb35cf611911c69435e464"
+      },
+      "cameras": {
+        "00_Collection": {
+          "scene": "0 · 白檐之间 / Exhibition",
+          "camera": "00_Collection · 展台全景",
+          "frame": 1
+        },
+        "01_Bridge": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "01_Bridge · 门楼 · 迎光",
+          "frame": 1
+        },
+        "02_Fins": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "02_Fins · 门楼 · 四字与竖格",
+          "frame": 19
+        },
+        "03_Wall": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "03_Wall · 侧墙 · 题字与层廊",
+          "frame": 37
+        },
+        "19_Elevation": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "19_Elevation · 门楼 · 正立面",
+          "frame": 55
+        },
+        "A_reverse": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "A_reverse · 檐口右视",
+          "frame": 73
+        },
+        "15_Piers": {
+          "scene": "A · 门楼 / The bridge",
+          "camera": "15_Piers · 门楼 · 仰望柱廊",
+          "frame": 91
+        },
+        "04_Court": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "04_Court · 白廊 · 中庭",
+          "frame": 1
+        },
+        "05_Arcade": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "05_Arcade · 白廊 · 栏板与门窗",
+          "frame": 19
+        },
+        "06_Towers": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "06_Towers · 白廊 · 镂空端塔",
+          "frame": 37
+        },
+        "20_Columns": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "20_Columns · 白廊 · 连柱与檐口",
+          "frame": 55
+        },
+        "B_axis": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "B_axis · 外墙与廊端",
+          "frame": 73
+        },
+        "B_sky": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "B_sky · 檐口仰拍",
+          "frame": 91
+        },
+        "B_light": {
+          "scene": "B · 白廊 / The open court",
+          "camera": "B_light · 圆柱连廊",
+          "frame": 109
+        },
+        "07_Crescent": {
+          "scene": "C · 弧楼 / The crescent",
+          "camera": "07_Crescent · 弧楼 · 弧檐与宽阶",
+          "frame": 1
+        },
+        "08_Louvres": {
+          "scene": "C · 弧楼 / The crescent",
+          "camera": "08_Louvres · 弧楼 · 白色百叶",
+          "frame": 19
+        },
+        "21_Curve": {
+          "scene": "C · 弧楼 / The crescent",
+          "camera": "21_Curve · 弧楼 · 屋面与曲线",
+          "frame": 37
+        },
+        "16_Stair": {
+          "scene": "C · 弧楼 / The crescent",
+          "camera": "16_Stair · 弧楼 · 踏步与扶手",
+          "frame": 55
+        },
+        "C_corner": {
+          "scene": "C · 弧楼 / The crescent",
+          "camera": "C_corner · 左斜视",
+          "frame": 73
+        },
+        "09_Hall": {
+          "scene": "D · 风雨操场 / The hall",
+          "camera": "09_Hall · 风雨操场 · 厚框与屋盖",
+          "frame": 1
+        },
+        "10_Courtline": {
+          "scene": "D · 风雨操场 / The hall",
+          "camera": "10_Courtline · 半场 · 篮架与深窗",
+          "frame": 19
+        },
+        "D_west": {
+          "scene": "D · 风雨操场 / The hall",
+          "camera": "D_west · 场馆侧视",
+          "frame": 37
+        },
+        "11_Dining": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "11_Dining · 虚构食堂 · 午间",
+          "frame": 1
+        },
+        "12_DiningCut": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "12_DiningCut · 虚构食堂 · 展开视角",
+          "frame": 19
+        },
+        "17_Service": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "17_Service · 虚构取餐台",
+          "frame": 37
+        },
+        "E_table": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "E_table · 虚构食堂 · 桌边",
+          "frame": 55
+        },
+        "22_Tray": {
+          "scene": "E · 食堂 · 虚构 / Dining study",
+          "camera": "22_Tray · 虚构食堂 · 两套餐具",
+          "frame": 73
+        },
+        "13_Classroom": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "13_Classroom · 虚构教室 · 几何课",
+          "frame": 1
+        },
+        "14_ClassCut": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "14_ClassCut · 虚构教室 · 展开视角",
+          "frame": 19
+        },
+        "18_Lesson": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "18_Lesson · 讲桌与黑板",
+          "frame": 37
+        },
+        "F_notebook": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "F_notebook · 桌上的习作",
+          "frame": 55
+        },
+        "23_Notebook": {
+          "scene": "F · 教室 · 虚构 / Classroom study",
+          "camera": "23_Notebook · 虚构教室 · 翻开的练习册",
+          "frame": 73
+        }
+      },
+      "autoScripts": 0,
+      "sha256": "038f8f175a4603292561ee0d9aea5a4a1cea85a1ebd7dabc62a9473da7a97411"
+    },
+    {
+      "file": "Xiaoyan.blend",
+      "blender": "4.3.2",
+      "externalMedia": {
+        "images": 0,
+        "libraries": 0,
+        "movieclips": 0,
+        "sounds": 0,
+        "volumes": 0,
+        "cache_files": 0
+      },
+      "packedFonts": {},
+      "cameras": {},
+      "autoScripts": 0,
+      "sha256": "978dc5c224cb3137ec0cec9b61fd901f7a8f10602803bfdf805971030687ce31"
+    }
+  ],
+  "exports": [
+    {
+      "file": "Yizhi-Campus-R5.glb",
+      "sha256": "9e8ed76b54766949c31e3bfd0f65922a8784a965adeb531ca73cc0fa6e7ea34e",
+      "embeddedBufferBytes": 53077020,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "Yizhi-Daylight.glb",
+      "sha256": "01f7b2fe2b0d3bfc67c60a170bf06c8848a4b66f7a4e6c45758e6eb4ad4dd37e",
+      "embeddedBufferBytes": 30449736,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "A-Bridge.glb",
+      "sha256": "de2d219d879a90c1f6d12a08242f9a4dc40193f6c288efacbddbafcd7f1aec8d",
+      "embeddedBufferBytes": 11308584,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "B-Arcade.glb",
+      "sha256": "7df0d9894afbdc119cf6c2ae7af4bbdcf1c83dea36deede146758ba2b6aab97f",
+      "embeddedBufferBytes": 10438200,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "C-Crescent.glb",
+      "sha256": "a74ca8f5016b96a34aa82c160f5f01a2e756f61534a77b668c1376e4520fd550",
+      "embeddedBufferBytes": 9016272,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "D-Hall.glb",
+      "sha256": "628a839d997d30597b08c6f975618dae69e185a156ff3b27a57581655b3fb22b",
+      "embeddedBufferBytes": 8031048,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "E-Dining-fiction.glb",
+      "sha256": "76116bcf1fe02b6569650e1152aae0d1f967c2e73c2d2aeb97d01cf6bbb15582",
+      "embeddedBufferBytes": 3732048,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "F-Classroom-fiction.glb",
+      "sha256": "8cff3ed7278132c664431762b6077c088d92d916bd3a2190eb6bb7f9caec29e7",
+      "embeddedBufferBytes": 3041568,
+      "externalBuffers": 0,
+      "images": 0
+    },
+    {
+      "file": "Xiaoyan.glb",
+      "sha256": "15d2bc9bdc7caeaec4429d6c229ad96b0532cb74ab06ff859f3cb80ab17c36e6",
+      "embeddedBufferBytes": 830448,
+      "externalBuffers": 0,
+      "images": 0
+    }
+  ],
+  "images": [
+    {
+      "key": "X01_Campus",
+      "frame": 1,
+      "sha256": "fea37e17f8b1c7c427e92725ffddc445e43fe6894f9e2481692a3fde02add9ec"
+    },
+    {
+      "key": "X02_Garden",
+      "frame": 19,
+      "sha256": "05244621444deae0cfaf49b37a164f40da4b3dc4c431e1ab0ce6644601751fbe"
+    },
+    {
+      "key": "X03_Teaching",
+      "frame": 37,
+      "sha256": "20067ce3a3fdee83aab6c0169bba69d8f045ce130cd17902c781a37a0a407297"
+    },
+    {
+      "key": "X04_Living",
+      "frame": 55,
+      "sha256": "e3a2ee252c244d8df40de4619ccc763837a870a3ceac813d6fb0e59449249e91"
+    },
+    {
+      "key": "X05_Field",
+      "frame": 73,
+      "sha256": "8de5732ee1305d219579a2e26fa5500c75263811671a2fb42b3004890d2b489d"
+    },
+    {
+      "key": "X06_Oval",
+      "frame": 91,
+      "sha256": "3ff799a975fe9e336622e7245d87cd50ea299b70a60e189deff2f282c33a0d70"
+    },
+    {
+      "key": "X07_Craft",
+      "frame": 109,
+      "sha256": "1c1ce330a10444329dd4d5835c93f2b4d71de3ff648d2e9d770a12f1b1903142"
+    },
+    {
+      "key": "X08_Gates",
+      "frame": 127,
+      "sha256": "d51e1ef49ed8efeb144cdc9519a37f0f0a0c1c649bfe3e4104308741dd2933e7"
+    },
+    {
+      "key": "X09_Arcades",
+      "frame": 145,
+      "sha256": "ee90744a014c9099d9db7e364b2f1dedc4e8aa2f6d06e7a611fdf0cf3c0457f9"
+    },
+    {
+      "key": "X10_Ball",
+      "frame": 163,
+      "sha256": "2c9b89e62d9f646664cab1b714fa7e2ff134671b954141fc4624f9455bf0968c"
+    },
+    {
+      "key": "X11_Terrace",
+      "frame": 181,
+      "sha256": "ee6ffab4da148eb9c6e529f5ff411bcb299cea5652c1c8e160ca6f42f797b4a4"
+    },
+    {
+      "key": "X12_Park",
+      "frame": 199,
+      "sha256": "b96f54aa646f682af0dae8601a906c66af44aa5aae2ef32aa2b0647e6a71cfb5"
+    },
+    {
+      "key": "X13_Loggia",
+      "frame": 217,
+      "sha256": "2b295fa5254d933a8ba4627cbfc6d554d7c10d6e473e1f1a0fc2c2d825a183f5"
+    },
+    {
+      "key": "X14_Wings",
+      "frame": 235,
+      "sha256": "58c36d5b8f48881b5645ade07d09c94c9a987d66ad1578a9e100458d94fad942"
+    },
+    {
+      "key": "X15_Sweep",
+      "frame": 253,
+      "sha256": "9b4727fcb90fe43b4ba9dc7e552c5640c9bac0cad9a4e908c2f1587ddd375e47"
+    },
+    {
+      "key": "X16_Ground",
+      "frame": 271,
+      "sha256": "395d80f2f273d6186fa5ed80501e1fa131005135815cc9021665a17f9da67f21"
+    },
+    {
+      "key": "X17_Roof",
+      "frame": 289,
+      "sha256": "7b8a4af603abd62f256d7d509e403c19dc503b589774c7cb67309cbbe9b32bbb"
+    },
+    {
+      "key": "X18_Hoop",
+      "frame": 307,
+      "sha256": "244cfa456baa0f1a8aad3c1975c09fd4a4a45811309d21ccfa8476bc638404df"
+    },
+    {
+      "key": "X19_Volley",
+      "frame": 325,
+      "sha256": "d7c39bb79af3212157af73c3034f0d9076b634460bf3eeb54f9e67b1f5aa9788"
+    },
+    {
+      "key": "X20_Diagonal",
+      "frame": 343,
+      "sha256": "9d949500605918f991d141af51e476b254592267cc93bb8ec74b100ea2c3807a"
+    },
+    {
+      "key": "X21_Halls",
+      "frame": 361,
+      "sha256": "53cb74d7a74d31c5bb317afe55eb1533e5593ae95d669e9762e2ffbf3274afaf"
+    },
+    {
+      "key": "X22_Workshop",
+      "frame": 379,
+      "sha256": "bb51091b9dac1fa58946f0cf4c6fb5c32e2648a95a6713b982815ed2e673425b"
+    },
+    {
+      "key": "X23_South",
+      "frame": 397,
+      "sha256": "8023de973ba9a507a439ec33af0ef664427de7947b826b7ecf104f57df31a465"
+    },
+    {
+      "key": "X24_Courts",
+      "frame": 415,
+      "sha256": "f59127f8240a1630fd430361c84b173f6906c30e5de3916372f71181bad5b9d9"
+    },
+    {
+      "key": "X25_Upper",
+      "frame": 433,
+      "sha256": "62c2069f00e7fec8bf71bb43cab4b6f8a39a28a139d58a88cd1918ecd1a39e3c"
+    },
+    {
+      "key": "X26_West",
+      "frame": 451,
+      "sha256": "e5e2391d9e3daacb43325e01ff50c787c9e37b8d5e4714cb5d6504386070aaea"
+    },
+    {
+      "key": "X27_East",
+      "frame": 469,
+      "sha256": "664b52e7ea8be7a3c5767749ef989e0b2af24dee40c331df3350da312cd80781"
+    },
+    {
+      "key": "X28_Auto",
+      "frame": 487,
+      "sha256": "9076d1ad1ab5497f3fd271f3a79455acb1aace517a5b6ef16f542d9cf6fa3c02"
+    },
+    {
+      "key": "X29_Car",
+      "frame": 505,
+      "sha256": "9f440841d1dd306d0d7d465c6511eafe377f45d27711a1e37f989e1e8e631226"
+    },
+    {
+      "key": "X30_Labs",
+      "frame": 523,
+      "sha256": "afe2f9c509b0a481caeaa81def82b609a126c7ad2b25efa06cbfe35d70e9dfa1"
+    },
+    {
+      "key": "X31_Info",
+      "frame": 541,
+      "sha256": "f4594bd933a37b8706719c19d84df8cf69a113de6a8e4e57da4e39673b3eb6ad"
+    },
+    {
+      "key": "X32_Suite",
+      "frame": 559,
+      "sha256": "3a4435c3a1190996a83c0134f7c9979f26742c5022bcd7f37609df08f825edec"
+    },
+    {
+      "key": "X33_Shade",
+      "frame": 577,
+      "sha256": "352c5319a1dba8bce27b2fdd483f28b9fa5afbf04feecc6a8d6c887c74cad024"
+    },
+    {
+      "key": "X34_Street",
+      "frame": 595,
+      "sha256": "61158e3d68f13fb50e4f1c3a9d7d2e9ea339a3232a8b8e0e6703bb6cd9ff026b"
+    },
+    {
+      "key": "X35_Concrete",
+      "frame": 613,
+      "sha256": "10a767354ab621f06b45264a798eb5ec0f7fdfe5e37857d206e18ed62502b92d"
+    },
+    {
+      "key": "X36_Promenade",
+      "frame": 631,
+      "sha256": "618cc30ca00733814f4c6e2176455fdbb619015979152ede8dc5f94063aad366"
+    },
+    {
+      "key": "00_Collection",
+      "frame": 1,
+      "sha256": "0e7791e00da7af2eec194aad0d32be9fd8f43e6355b4a283631a52813d73f724"
+    },
+    {
+      "key": "01_Bridge",
+      "frame": 1,
+      "sha256": "759900afd7033aa6610e6b5bc78b67ad93a10ea2098acf5f92e82e4cf87057fa"
+    },
+    {
+      "key": "02_Fins",
+      "frame": 19,
+      "sha256": "f687dbf7a9e963f6413a03117ef6d23c6d85f419a9087c05bc4ae5f8d21c6910"
+    },
+    {
+      "key": "03_Wall",
+      "frame": 37,
+      "sha256": "bd4b1fd070f27018caac87f8b38eb1e20f953e94afe08207881d8a77aaca450b"
+    },
+    {
+      "key": "04_Court",
+      "frame": 1,
+      "sha256": "bb006c565fe9ca70341196cf265d721a8e54bdd68258a3f10335db08f4822574"
+    },
+    {
+      "key": "05_Arcade",
+      "frame": 19,
+      "sha256": "bc82524585236212b445bea0894df5d7d698a92549b0823de73b344269a650ae"
+    },
+    {
+      "key": "06_Towers",
+      "frame": 37,
+      "sha256": "ae0727ed9913131abf31f39cea4ba3be1b9f50f5be2bb8fed0c81499c84b8d83"
+    },
+    {
+      "key": "07_Crescent",
+      "frame": 1,
+      "sha256": "9d8d96aa349192644143a926a5429c2319c4ab422f4379f4c1c6e8b9f42f250e"
+    },
+    {
+      "key": "08_Louvres",
+      "frame": 19,
+      "sha256": "64fd442f5635dfc36c6b9d4200350a3b2e26de227f8b822169ba0d7a9eaa640b"
+    },
+    {
+      "key": "09_Hall",
+      "frame": 1,
+      "sha256": "e43cca34ca8c09984724a2fa2c89c654f0ff86efdbdbf1bbb1788ee64cc21636"
+    },
+    {
+      "key": "10_Courtline",
+      "frame": 19,
+      "sha256": "ccb1976a3b0a62e369fed689c0f89b1627e5cf35a8719d8ba41f802b19c22374"
+    },
+    {
+      "key": "11_Dining",
+      "frame": 1,
+      "sha256": "98484731b6f450d1a92fb599f039b40018f5db5a2de4fbf6a982f160d8ffdf8f"
+    },
+    {
+      "key": "12_DiningCut",
+      "frame": 19,
+      "sha256": "277610fd904043d82a2e8d24f07fb49e411ad6ef2526b3e12b3f4c97cfebbdb3"
+    },
+    {
+      "key": "13_Classroom",
+      "frame": 1,
+      "sha256": "3d1ca803c4d6967f75ba1ee6f83c49f906778f46170033e57a7e8ab3009b2843"
+    },
+    {
+      "key": "14_ClassCut",
+      "frame": 19,
+      "sha256": "7ad1484df287c81231634e80e1bdb11d5043c583029431dad05e989a2c5dfc0f"
+    },
+    {
+      "key": "15_Piers",
+      "frame": 91,
+      "sha256": "42159e772564c6b10b58f9356fa50be55561651e3fedca5b4c773526fda451c1"
+    },
+    {
+      "key": "16_Stair",
+      "frame": 55,
+      "sha256": "8c679d6178164cfe5aca02eed90e1d36b7c5bcdf9a6c517db8dd898d49e1e0bf"
+    },
+    {
+      "key": "17_Service",
+      "frame": 37,
+      "sha256": "bb9db7fa7a23e098a024d20cafdccb4b150a91027f5b34407c69710acf58fce2"
+    },
+    {
+      "key": "18_Lesson",
+      "frame": 37,
+      "sha256": "79f7659915f17e10b40efd6d041f4bd9bb6090a193579221fcae068090f1cc55"
+    },
+    {
+      "key": "19_Elevation",
+      "frame": 55,
+      "sha256": "b706cf0d798974a229ae7a38f8f47dc0b121340ca06b70e77d7cce744cee9f91"
+    },
+    {
+      "key": "20_Columns",
+      "frame": 55,
+      "sha256": "e7de1cec69ab681161d7e46d61cfd0d30b1345a4c16ea849348f2673d446fe3a"
+    },
+    {
+      "key": "21_Curve",
+      "frame": 37,
+      "sha256": "dbf1496e84d283e28981ebb4ed83787838cb65ecf3b2d5b3a2eb13b713a4d1d7"
+    },
+    {
+      "key": "22_Tray",
+      "frame": 73,
+      "sha256": "460ea01dce6421a5a525fe83533283b0be4deea3cebdbcfbb14d592e5d65bb47"
+    },
+    {
+      "key": "23_Notebook",
+      "frame": 73,
+      "sha256": "692019be962c8d6df47d67c753432205820868ce38d60c2ea009bddce8551af5"
+    }
+  ],
+  "matchingStamps": 60,
+  "modelMediaReferences": 0,
+  "embeddedFontsChecked": true,
+  "renderExifGpsEntries": 0
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f7f6f2">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>一职校园 · 分区看图</title>
+<style>@@CSS@@</style>
+<noscript><style>.tools,#toc,#pins,.arrows,.tabs,.prevnext,#read,#switch{display:none!important}.detail[hidden]{display:block!important}.photos{overflow:visible!important;aspect-ratio:auto!important}.photos img{height:auto!important;margin:10px 0}</style></noscript>
+</head>
+<body>
+<header>
+ <div class="wordmark">
+  <svg viewBox="0 0 54 46" aria-hidden="true"><path d="M2 6h50v3H2zM2 10h3v14H2zm7 0h3v14H9zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm7 0h3v14h-3zm6 0h2v14h-2zM2 26h50v2H2zM8 29h3v12H8zm7 0h3v12h-3zm21 0h3v12h-3zm7 0h3v12h-3z" fill="currentColor"/><path d="M23 41V31h8v10" fill="#aa4426"/></svg>
+  <h1>一职校园</h1><span>分区看图</span>
+ </div>
+ <div class="tools"><button type="button" id="labels" aria-pressed="true">隐藏编号</button><button type="button" id="overview">看全校</button></div>
+</header>
+<main>
+ <section id="panel" aria-label="整校日光模型">
+  <div id="mainShot">
+   <img id="campus" src="@@HERO@@" width="762" height="1073" alt="一职整校展览日光模型俯视实渲图。上方为生活楼群，左边为水岸，右边为体育区，下方为行政与实训楼群。">
+   <div id="pins">@@PINS@@</div>
+   <button type="button" class="enlarge" id="allZoom" aria-label="单独查看整校原图"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+  </div>
+ </section>
+ <section id="detail" aria-label="建筑近景">
+  <div id="read" aria-live="polite">
+   <div class="prevnext"><div class="unit"><span id="number">00</span><h2 id="name">一职校园</h2></div>
+    <div class="arrows">
+     <button type="button" id="before" aria-label="上一组"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+     <button type="button" id="after" aria-label="下一组"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    </div>
+   </div>
+   <p id="description"></p>
+  </div>
+  <div class="photos" id="photos">@@FIGURES@@<button class="enlarge" type="button" id="oneZoom" aria-label="放大当前近景"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+  <div id="switch"><div class="caption"><span id="plate"></span> <span id="scene"></span></div><div class="tabs" id="tabs" role="group" aria-label="切换本组照片"></div></div>
+  <nav id="toc" aria-label="分区目录">@@TOC@@</nav>
+  <footer>白檐之间　/　R5 <span>建筑外观研究 · 艺术化比例</span></footer>
+  <noscript>当前浏览器停用了脚本。下方仍可查看全部实渲图。</noscript>
+ </section>
+</main>
+<dialog id="large" aria-label="查看大图">
+ <img id="bigPhoto" alt="">
+ <div id="bigControls">
+  <button id="smaller" aria-label="缩小">−</button><button id="fitted" aria-label="复位">100%</button><button id="larger" aria-label="放大">+</button>
+  <button id="close" aria-label="关闭大图">关闭</button>
+ </div>
+</dialog>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

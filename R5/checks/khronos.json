@@ -1,0 +1,75 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "files": [
+    {
+      "file": "A-Bridge.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "B-Arcade.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "C-Crescent.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "D-Hall.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "E-Dining-fiction.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "F-Classroom-fiction.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "Yizhi-Daylight.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    }
+  ]
+}

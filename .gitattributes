@@ -1,0 +1,8 @@
+# Preserve the bytes recorded in the R5 checksums on every platform.
+R5/** -text
+R5/**/*.png binary
+R5/**/*.blend binary
+R5/**/*.glb binary
+R5/**/*.otf binary
+R5/*.html linguist-generated=true
+R5/checks/** linguist-generated=true

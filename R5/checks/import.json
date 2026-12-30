@@ -1,0 +1,101 @@
+{
+  "blender": "4.3.2",
+  "files": [
+    {
+      "file": "A-Bridge.glb",
+      "roots": [
+        "A"
+      ],
+      "nodes": 235,
+      "meshNodes": 207,
+      "triangles": 470200,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 235,
+      "maxAbsoluteError": 7.63e-06
+    },
+    {
+      "file": "B-Arcade.glb",
+      "roots": [
+        "B"
+      ],
+      "nodes": 334,
+      "meshNodes": 277,
+      "triangles": 777888,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 334,
+      "maxAbsoluteError": 1.049e-05
+    },
+    {
+      "file": "C-Crescent.glb",
+      "roots": [
+        "C"
+      ],
+      "nodes": 130,
+      "meshNodes": 110,
+      "triangles": 341704,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 130,
+      "maxAbsoluteError": 2.15e-06
+    },
+    {
+      "file": "D-Hall.glb",
+      "roots": [
+        "D"
+      ],
+      "nodes": 97,
+      "meshNodes": 88,
+      "triangles": 412540,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 97,
+      "maxAbsoluteError": 3.7e-07
+    },
+    {
+      "file": "E-Dining-fiction.glb",
+      "roots": [
+        "E"
+      ],
+      "nodes": 101,
+      "meshNodes": 82,
+      "triangles": 257080,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 101,
+      "maxAbsoluteError": 3.7e-07
+    },
+    {
+      "file": "F-Classroom-fiction.glb",
+      "roots": [
+        "F"
+      ],
+      "nodes": 191,
+      "meshNodes": 153,
+      "triangles": 185044,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 191,
+      "maxAbsoluteError": 1.3e-07
+    },
+    {
+      "file": "Yizhi-Daylight.glb",
+      "roots": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "nodes": 1088,
+      "meshNodes": 917,
+      "triangles": 2444456,
+      "standalone": true,
+      "sizeAndPositionMatched": true,
+      "comparedWorldMatrices": 1088,
+      "maxAbsoluteError": 3.052e-05
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "file": "Yizhi-Daylight-Play.html",
+  "sha256": "90d8bc8021bb4fa4e45eb620967fe4165e8d7d7c6fb7fe6ec7edbc4ec8da4341",
+  "testedViews": 144,
+  "instancesTested": 894699,
+  "disagreements": 0,
+  "method": "8 transformed corners compared with the oriented bounding box against all clip planes. Counts only, no device FPS.",
+  "aspectChecks": [
+    {
+      "aspect": 0.46208530805687204,
+      "exteriorThirdPersonViews": 14,
+      "unculled": 143011162,
+      "withSpheres": 11705848,
+      "withBoxes": 8837366,
+      "withDistantPlants": 5030616,
+      "treesByLevel": [
+        7,
+        39,
+        1347
+      ],
+      "fullOverview": 143011162,
+      "adaptiveOverview": 46917542,
+      "reductionFromBoxesPercent": 43.1
+    },
+    {
+      "aspect": 1.5517241379310345,
+      "exteriorThirdPersonViews": 14,
+      "unculled": 143011162,
+      "withSpheres": 22344290,
+      "withBoxes": 18780408,
+      "withDistantPlants": 9028076,
+      "treesByLevel": [
+        25,
+        297,
+        3575
+      ],
+      "fullOverview": 143011162,
+      "adaptiveOverview": 46917542,
+      "reductionFromBoxesPercent": 51.9
+    },
+    {
+      "aspect": 2.164102564102564,
+      "exteriorThirdPersonViews": 14,
+      "unculled": 143011162,
+      "withSpheres": 28101216,
+      "withBoxes": 23782048,
+      "withDistantPlants": 11250184,
+      "treesByLevel": [
+        47,
+        428,
+        4703
+      ],
+      "fullOverview": 143011162,
+      "adaptiveOverview": 46917542,
+      "reductionFromBoxesPercent": 52.7
+    }
+  ],
+  "plantMeshes": 19,
+  "firstPlaneChecks": 168,
+  "thirdPersonFits": 42,
+  "worstFirstPlaneNdc": [
+    0.3389782325231186,
+    0.5666135852615992
+  ]
+}

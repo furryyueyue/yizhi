@@ -1,0 +1,1089 @@
+{
+  "method": "Mean absolute difference on 80 by 50 box-filtered RGB samples, 0 to 255, all camera pairs",
+  "pairs": 3600,
+  "correct": 60,
+  "maxDifference": 3.4735,
+  "minMargin": 14.3371,
+  "frames": [
+    {
+      "key": "X01_Campus",
+      "size": [
+        3040,
+        4282
+      ],
+      "sha256": "fea37e17f8b1c7c427e92725ffddc445e43fe6894f9e2481692a3fde02add9ec",
+      "referenceSize": [
+        820,
+        1155
+      ],
+      "referenceSha256": "ad7120992d5d174b9e1dbb38d791c9f989ed870da34ba54e105426c0566edc17",
+      "nearest": "X01_Campus",
+      "next": "X15_Sweep",
+      "meanAbsoluteDifference": 1.7413,
+      "nextDifference": 29.2322,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X15_Sweep",
+      "size": [
+        3240,
+        1862
+      ],
+      "sha256": "9b4727fcb90fe43b4ba9dc7e552c5640c9bac0cad9a4e908c2f1587ddd375e47",
+      "referenceSize": [
+        820,
+        471
+      ],
+      "referenceSha256": "a42443a3cf1765bb18b8630f36e60aa63ff68438556c7a3ee69738cc3eab986d",
+      "nearest": "X15_Sweep",
+      "next": "X25_Upper",
+      "meanAbsoluteDifference": 1.7699,
+      "nextDifference": 27.9031,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X08_Gates",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "d51e1ef49ed8efeb144cdc9519a37f0f0a0c1c649bfe3e4104308741dd2933e7",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c1f22dd6f78b2ba607683dfeb76a02050eaa8bbdca03a4c3e0913ba71f6a0931",
+      "nearest": "X08_Gates",
+      "next": "19_Elevation",
+      "meanAbsoluteDifference": 1.9634,
+      "nextDifference": 40.0792,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X16_Ground",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "395d80f2f273d6186fa5ed80501e1fa131005135815cc9021665a17f9da67f21",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "e2f609feaa30e09e6d0dff09101915fba0984db2123594d3b517adbe2644abdb",
+      "nearest": "X16_Ground",
+      "next": "X08_Gates",
+      "meanAbsoluteDifference": 2.1458,
+      "nextDifference": 42.094,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X03_Teaching",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "20067ce3a3fdee83aab6c0169bba69d8f045ce130cd17902c781a37a0a407297",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "a9d4481196bf64d30880faa11ce32152446f81f79767332d5ec9fa1639d9974f",
+      "nearest": "X03_Teaching",
+      "next": "X14_Wings",
+      "meanAbsoluteDifference": 3.2237,
+      "nextDifference": 48.1817,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X09_Arcades",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "ee90744a014c9099d9db7e364b2f1dedc4e8aa2f6d06e7a611fdf0cf3c0457f9",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "6f2aa25cd042109b312200fb7ff38cdb12a3101f616d7444ce470eed0277fb5e",
+      "nearest": "X09_Arcades",
+      "next": "X34_Street",
+      "meanAbsoluteDifference": 2.2022,
+      "nextDifference": 61.8835,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X14_Wings",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "58c36d5b8f48881b5645ade07d09c94c9a987d66ad1578a9e100458d94fad942",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "17936079523373b47b9465686bfda8af463ab195f8e9abd20bc687f0e03cf478",
+      "nearest": "X14_Wings",
+      "next": "X23_South",
+      "meanAbsoluteDifference": 2.6152,
+      "nextDifference": 37.5914,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X04_Living",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "e3a2ee252c244d8df40de4619ccc763837a870a3ceac813d6fb0e59449249e91",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "21bc4b6236074b3baad9634bb28f40e25e00ecc700e1bf8a71818405e186b294",
+      "nearest": "X04_Living",
+      "next": "X25_Upper",
+      "meanAbsoluteDifference": 2.5879,
+      "nextDifference": 38.9382,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X13_Loggia",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "2b295fa5254d933a8ba4627cbfc6d554d7c10d6e473e1f1a0fc2c2d825a183f5",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "f4463194f83835c30d7ff652fb43ba04aadeea8bf4a050ba9b3eb4a95cdb7774",
+      "nearest": "X13_Loggia",
+      "next": "X21_Halls",
+      "meanAbsoluteDifference": 2.3159,
+      "nextDifference": 60.6286,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X07_Craft",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "1c1ce330a10444329dd4d5835c93f2b4d71de3ff648d2e9d770a12f1b1903142",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "f4d58b9cb43d4506969d79833285ab10f3810abe309e05e7d080f65481c0b350",
+      "nearest": "X07_Craft",
+      "next": "X32_Suite",
+      "meanAbsoluteDifference": 2.0141,
+      "nextDifference": 35.4105,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X11_Terrace",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "ee6ffab4da148eb9c6e529f5ff411bcb299cea5652c1c8e160ca6f42f797b4a4",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "70d213be29a55020572710512ac41d15db85d9e1ac0bdf1fcfce96d8d658a332",
+      "nearest": "X11_Terrace",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 1.8123,
+      "nextDifference": 40.1831,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X02_Garden",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "05244621444deae0cfaf49b37a164f40da4b3dc4c431e1ab0ce6644601751fbe",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "7cae40b3d28abb98adbdd1ba080a73b15892b71271c228f3c18638f35376f26f",
+      "nearest": "X02_Garden",
+      "next": "X20_Diagonal",
+      "meanAbsoluteDifference": 2.4919,
+      "nextDifference": 51.1198,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X06_Oval",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "3ff799a975fe9e336622e7245d87cd50ea299b70a60e189deff2f282c33a0d70",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "e90eadb43bd144baf4456529efd38261a11b01d3d8599f4c3fdb9764a45cd5b3",
+      "nearest": "X06_Oval",
+      "next": "X35_Concrete",
+      "meanAbsoluteDifference": 1.671,
+      "nextDifference": 45.7765,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X12_Park",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "b96f54aa646f682af0dae8601a906c66af44aa5aae2ef32aa2b0647e6a71cfb5",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "883fe26bb297dfe992900981b5f71c5c139a82d8af67a4593b39c4ba59bc3cd9",
+      "nearest": "X12_Park",
+      "next": "X14_Wings",
+      "meanAbsoluteDifference": 1.1279,
+      "nextDifference": 45.1156,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X17_Roof",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "7b8a4af603abd62f256d7d509e403c19dc503b589774c7cb67309cbbe9b32bbb",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "5db49a2d3e4b0688ae3821a5678cf045ad43e895f5a7f8de5319a4ad5d029b18",
+      "nearest": "X17_Roof",
+      "next": "X36_Promenade",
+      "meanAbsoluteDifference": 1.2992,
+      "nextDifference": 42.0989,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X05_Field",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "8de5732ee1305d219579a2e26fa5500c75263811671a2fb42b3004890d2b489d",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "b92a290da683bde696262d29cd2340612030bf1684791e4330b619dfaae70b06",
+      "nearest": "X05_Field",
+      "next": "X22_Workshop",
+      "meanAbsoluteDifference": 2.863,
+      "nextDifference": 36.1082,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X10_Ball",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "2c9b89e62d9f646664cab1b714fa7e2ff134671b954141fc4624f9455bf0968c",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "7c8f3fa678900c1d9fe292fe144b610691321f9f9a69f6ff5558de749aed2a80",
+      "nearest": "X10_Ball",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 2.1603,
+      "nextDifference": 47.6448,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X18_Hoop",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "244cfa456baa0f1a8aad3c1975c09fd4a4a45811309d21ccfa8476bc638404df",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "93fa4f86b53842892c2b345b9c0bef9720ff9a2537cfc3fdfa16d95268e11837",
+      "nearest": "X18_Hoop",
+      "next": "X35_Concrete",
+      "meanAbsoluteDifference": 1.2114,
+      "nextDifference": 56.0369,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X19_Volley",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "d7c39bb79af3212157af73c3034f0d9076b634460bf3eeb54f9e67b1f5aa9788",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "64c0e3a87a695bbe3aec249752132bd9a9f7b3e9a8a8386043c6fbee48498835",
+      "nearest": "X19_Volley",
+      "next": "X23_South",
+      "meanAbsoluteDifference": 1.9797,
+      "nextDifference": 42.7012,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X20_Diagonal",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "9d949500605918f991d141af51e476b254592267cc93bb8ec74b100ea2c3807a",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c8546062bda7df69aef3c34f4d6728dd3b2357fa0410283abd176013e7087b3a",
+      "nearest": "X20_Diagonal",
+      "next": "X02_Garden",
+      "meanAbsoluteDifference": 2.3446,
+      "nextDifference": 51.2218,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X21_Halls",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "53cb74d7a74d31c5bb317afe55eb1533e5593ae95d669e9762e2ffbf3274afaf",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "84714931b8e2c78136ca6c2e89290df5bc2575ec4c2b74fce51ecc590f5ee7f9",
+      "nearest": "X21_Halls",
+      "next": "X25_Upper",
+      "meanAbsoluteDifference": 2.1899,
+      "nextDifference": 38.1449,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X22_Workshop",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "bb51091b9dac1fa58946f0cf4c6fb5c32e2648a95a6713b982815ed2e673425b",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "49a0b5757669b13be463973b1b5117c57eccf142ab431fcad8e0ac3a8746413d",
+      "nearest": "X22_Workshop",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 1.3937,
+      "nextDifference": 35.1557,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X23_South",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "8023de973ba9a507a439ec33af0ef664427de7947b826b7ecf104f57df31a465",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "a81993abe00e922e1fe007541e55a7ca7d9300af96aa2fdda8e16f124a5b3322",
+      "nearest": "X23_South",
+      "next": "X15_Sweep",
+      "meanAbsoluteDifference": 2.6858,
+      "nextDifference": 35.07,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X24_Courts",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "f59127f8240a1630fd430361c84b173f6906c30e5de3916372f71181bad5b9d9",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "d063f181beae7a8ef2bf3d20de3a39b6c441ab10006314cf579353ef108d8102",
+      "nearest": "X24_Courts",
+      "next": "X35_Concrete",
+      "meanAbsoluteDifference": 1.7799,
+      "nextDifference": 52.3925,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X25_Upper",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "62c2069f00e7fec8bf71bb43cab4b6f8a39a28a139d58a88cd1918ecd1a39e3c",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "3ad7b7152e54520594c94823a1f55f3fffceb0382257b847adaf5c6e103173ba",
+      "nearest": "X25_Upper",
+      "next": "X15_Sweep",
+      "meanAbsoluteDifference": 2.4469,
+      "nextDifference": 27.1111,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X26_West",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "e5e2391d9e3daacb43325e01ff50c787c9e37b8d5e4714cb5d6504386070aaea",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "37dd65e42763acb38e88584a8594e47be19f4553ad108b5cdbe5d3cd5b1b3396",
+      "nearest": "X26_West",
+      "next": "X04_Living",
+      "meanAbsoluteDifference": 1.1094,
+      "nextDifference": 45.7483,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X27_East",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "664b52e7ea8be7a3c5767749ef989e0b2af24dee40c331df3350da312cd80781",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "eef3ff7ac413d56665b872a5158ec6489d4358f23e290168c08954c417de15aa",
+      "nearest": "X27_East",
+      "next": "X25_Upper",
+      "meanAbsoluteDifference": 2.1227,
+      "nextDifference": 41.4649,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X28_Auto",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "9076d1ad1ab5497f3fd271f3a79455acb1aace517a5b6ef16f542d9cf6fa3c02",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "1b4f30892cab61071d8b672d794af7fa5865bea122038a72196ae0c80ffa9ef3",
+      "nearest": "X28_Auto",
+      "next": "X20_Diagonal",
+      "meanAbsoluteDifference": 1.9227,
+      "nextDifference": 56.1858,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X29_Car",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "9f440841d1dd306d0d7d465c6511eafe377f45d27711a1e37f989e1e8e631226",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "96f11a1b8ae3706bf0685db7c2af4fad282e05c95c593297e79fcc9f95a9d67b",
+      "nearest": "X29_Car",
+      "next": "X10_Ball",
+      "meanAbsoluteDifference": 1.2245,
+      "nextDifference": 52.2551,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X30_Labs",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "afe2f9c509b0a481caeaa81def82b609a126c7ad2b25efa06cbfe35d70e9dfa1",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "a78679d5c22b844791099e2413b80f1f6ce72b019a096d6ae17fc5b2b3a12705",
+      "nearest": "X30_Labs",
+      "next": "X21_Halls",
+      "meanAbsoluteDifference": 2.2254,
+      "nextDifference": 51.5592,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X31_Info",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "f4594bd933a37b8706719c19d84df8cf69a113de6a8e4e57da4e39673b3eb6ad",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "27c5dddab47f42eb1a4b6671d93dfa5ad1934f4671fb9dcadbe8f8b3ab45b511",
+      "nearest": "X31_Info",
+      "next": "X15_Sweep",
+      "meanAbsoluteDifference": 1.6083,
+      "nextDifference": 53.9483,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X32_Suite",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "3a4435c3a1190996a83c0134f7c9979f26742c5022bcd7f37609df08f825edec",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "6d7e0e7a16a2a32770846131b40693e61d8265dc949841178994db29a0b7fa0f",
+      "nearest": "X32_Suite",
+      "next": "X07_Craft",
+      "meanAbsoluteDifference": 2.1402,
+      "nextDifference": 35.2006,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X33_Shade",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "352c5319a1dba8bce27b2fdd483f28b9fa5afbf04feecc6a8d6c887c74cad024",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "ad1fcb96e89073587fa180efe2957da685999f1f7513832db6c08bd3acc8df37",
+      "nearest": "X33_Shade",
+      "next": "16_Stair",
+      "meanAbsoluteDifference": 1.098,
+      "nextDifference": 58.0145,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X34_Street",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "61158e3d68f13fb50e4f1c3a9d7d2e9ea339a3232a8b8e0e6703bb6cd9ff026b",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "3a0e4a0b4be485b96f5ae6f17c65d9f0ca503a1839811e605cb3233a08bc6f50",
+      "nearest": "X34_Street",
+      "next": "X33_Shade",
+      "meanAbsoluteDifference": 1.628,
+      "nextDifference": 58.6829,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X35_Concrete",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "10a767354ab621f06b45264a798eb5ec0f7fdfe5e37857d206e18ed62502b92d",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "b33fec6de2cf4deab77da264d540c773fffd4bdc00dbb30dcaf375dcd86118ac",
+      "nearest": "X35_Concrete",
+      "next": "X06_Oval",
+      "meanAbsoluteDifference": 1.1961,
+      "nextDifference": 45.6283,
+      "uniqueMatch": true
+    },
+    {
+      "key": "X36_Promenade",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "618cc30ca00733814f4c6e2176455fdbb619015979152ede8dc5f94063aad366",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "042e6f0bde4caa078787810c954f7e231aa33b169dec7c204b293d9c07fe05cf",
+      "nearest": "X36_Promenade",
+      "next": "X17_Roof",
+      "meanAbsoluteDifference": 0.8819,
+      "nextDifference": 42.1592,
+      "uniqueMatch": true
+    },
+    {
+      "key": "00_Collection",
+      "size": [
+        3200,
+        2000
+      ],
+      "sha256": "0e7791e00da7af2eec194aad0d32be9fd8f43e6355b4a283631a52813d73f724",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "8c0e9b5b0bc284a116f7633ff46c4f1c4d1fa3b739c5b01c5e3ebb79c2845c15",
+      "nearest": "00_Collection",
+      "next": "14_ClassCut",
+      "meanAbsoluteDifference": 1.4202,
+      "nextDifference": 23.3934,
+      "uniqueMatch": true
+    },
+    {
+      "key": "01_Bridge",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "759900afd7033aa6610e6b5bc78b67ad93a10ea2098acf5f92e82e4cf87057fa",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "6e565f859c9ab979e5b7ac3958c4da1f9ed674995e5cbc98d40addce8b3286e4",
+      "nearest": "01_Bridge",
+      "next": "19_Elevation",
+      "meanAbsoluteDifference": 1.7522,
+      "nextDifference": 34.1805,
+      "uniqueMatch": true
+    },
+    {
+      "key": "19_Elevation",
+      "size": [
+        2560,
+        1174
+      ],
+      "sha256": "b706cf0d798974a229ae7a38f8f47dc0b121340ca06b70e77d7cce744cee9f91",
+      "referenceSize": [
+        820,
+        376
+      ],
+      "referenceSha256": "ffa249c80f3ae4314ceb01ce8d375b0cbe9b327f5df8e30f19e9735bae55af40",
+      "nearest": "19_Elevation",
+      "next": "01_Bridge",
+      "meanAbsoluteDifference": 1.9735,
+      "nextDifference": 34.8072,
+      "uniqueMatch": true
+    },
+    {
+      "key": "02_Fins",
+      "size": [
+        2560,
+        1407
+      ],
+      "sha256": "f687dbf7a9e963f6413a03117ef6d23c6d85f419a9087c05bc4ae5f8d21c6910",
+      "referenceSize": [
+        820,
+        451
+      ],
+      "referenceSha256": "3d83dce3edc1d76ad28f503b7c3e378c9eb7400f81098258a03247d8a3e88903",
+      "nearest": "02_Fins",
+      "next": "11_Dining",
+      "meanAbsoluteDifference": 2.1959,
+      "nextDifference": 39.662,
+      "uniqueMatch": true
+    },
+    {
+      "key": "15_Piers",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "42159e772564c6b10b58f9356fa50be55561651e3fedca5b4c773526fda451c1",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "df10d125858488d910576ebb0a3891921151ab3abc80b343fd559e066d545bc9",
+      "nearest": "15_Piers",
+      "next": "12_DiningCut",
+      "meanAbsoluteDifference": 1.6153,
+      "nextDifference": 45.6268,
+      "uniqueMatch": true
+    },
+    {
+      "key": "03_Wall",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "bd4b1fd070f27018caac87f8b38eb1e20f953e94afe08207881d8a77aaca450b",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "2e5663244e04ba08bb7035d8bed9a5c0ac742b2e6dc551e0a023d0f1e0f09323",
+      "nearest": "03_Wall",
+      "next": "X14_Wings",
+      "meanAbsoluteDifference": 1.1663,
+      "nextDifference": 59.8991,
+      "uniqueMatch": true
+    },
+    {
+      "key": "04_Court",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "bb006c565fe9ca70341196cf265d721a8e54bdd68258a3f10335db08f4822574",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "44f12307e42f83bb7bca5b63236d96afaaa668422a4dd1c45da662a78553c2cb",
+      "nearest": "04_Court",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 2.2667,
+      "nextDifference": 56.7567,
+      "uniqueMatch": true
+    },
+    {
+      "key": "05_Arcade",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "bc82524585236212b445bea0894df5d7d698a92549b0823de73b344269a650ae",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "a28497be2ba07b34387a2564568bfd6173c62fbbf2a3e573b90c3a42b56b634c",
+      "nearest": "05_Arcade",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 2.5044,
+      "nextDifference": 57.3048,
+      "uniqueMatch": true
+    },
+    {
+      "key": "20_Columns",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "e7de1cec69ab681161d7e46d61cfd0d30b1345a4c16ea849348f2673d446fe3a",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c26c1f82f7264f39772b5972a92c7e636eaa63abdb6bb23556612ff6fd09300e",
+      "nearest": "20_Columns",
+      "next": "X25_Upper",
+      "meanAbsoluteDifference": 3.4735,
+      "nextDifference": 45.5927,
+      "uniqueMatch": true
+    },
+    {
+      "key": "06_Towers",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "ae0727ed9913131abf31f39cea4ba3be1b9f50f5be2bb8fed0c81499c84b8d83",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "65c71e28bb0c4b80d51e67367ace8a0a58996b1df4d940914918b4a1f208978c",
+      "nearest": "06_Towers",
+      "next": "09_Hall",
+      "meanAbsoluteDifference": 1.263,
+      "nextDifference": 39.8537,
+      "uniqueMatch": true
+    },
+    {
+      "key": "07_Crescent",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "9d8d96aa349192644143a926a5429c2319c4ab422f4379f4c1c6e8b9f42f250e",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "127461189938cc29b8e68e42486d3d885c73c459e1c5879d78708e5cb18485cc",
+      "nearest": "07_Crescent",
+      "next": "12_DiningCut",
+      "meanAbsoluteDifference": 1.695,
+      "nextDifference": 37.2024,
+      "uniqueMatch": true
+    },
+    {
+      "key": "21_Curve",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "dbf1496e84d283e28981ebb4ed83787838cb65ecf3b2d5b3a2eb13b713a4d1d7",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "42bee350f4147b51da67ce38482b8bf396a6e2356c0f9afc69821176b76b6c22",
+      "nearest": "21_Curve",
+      "next": "14_ClassCut",
+      "meanAbsoluteDifference": 1.51,
+      "nextDifference": 31.2938,
+      "uniqueMatch": true
+    },
+    {
+      "key": "08_Louvres",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "64fd442f5635dfc36c6b9d4200350a3b2e26de227f8b822169ba0d7a9eaa640b",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "ed96d34990eadb6eb12b07565f6a8eac3a2db620bad85c006ff894add6c91999",
+      "nearest": "08_Louvres",
+      "next": "X05_Field",
+      "meanAbsoluteDifference": 2.1986,
+      "nextDifference": 52.4968,
+      "uniqueMatch": true
+    },
+    {
+      "key": "16_Stair",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "8c679d6178164cfe5aca02eed90e1d36b7c5bcdf9a6c517db8dd898d49e1e0bf",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "ac80abdcd892ea3cc469f26960685cdf50b35140af79de9d28bbb49fa0ef909d",
+      "nearest": "16_Stair",
+      "next": "X33_Shade",
+      "meanAbsoluteDifference": 2.0349,
+      "nextDifference": 57.1788,
+      "uniqueMatch": true
+    },
+    {
+      "key": "09_Hall",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "e43cca34ca8c09984724a2fa2c89c654f0ff86efdbdbf1bbb1788ee64cc21636",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "2a0c77e99439992b744936fb2525a2bf79f4cb2ce920f72948b0b07496f451d7",
+      "nearest": "09_Hall",
+      "next": "21_Curve",
+      "meanAbsoluteDifference": 1.4161,
+      "nextDifference": 37.7522,
+      "uniqueMatch": true
+    },
+    {
+      "key": "10_Courtline",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "ccb1976a3b0a62e369fed689c0f89b1627e5cf35a8719d8ba41f802b19c22374",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "523d61e5d95731b0758d45f16c719d249682a76a02ef095bdf8003e005445185",
+      "nearest": "10_Courtline",
+      "next": "X01_Campus",
+      "meanAbsoluteDifference": 1.5893,
+      "nextDifference": 51.2652,
+      "uniqueMatch": true
+    },
+    {
+      "key": "11_Dining",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "98484731b6f450d1a92fb599f039b40018f5db5a2de4fbf6a982f160d8ffdf8f",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "f5fb197cc24ee592b9eed4f3b95e181ecde633109043b094f289cf0f90e72041",
+      "nearest": "11_Dining",
+      "next": "13_Classroom",
+      "meanAbsoluteDifference": 1.7829,
+      "nextDifference": 31.6399,
+      "uniqueMatch": true
+    },
+    {
+      "key": "12_DiningCut",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "277610fd904043d82a2e8d24f07fb49e411ad6ef2526b3e12b3f4c97cfebbdb3",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c19e43afd38280761ede9d3f5bbd6c3dc455256a8819d0522ef6988b52843a04",
+      "nearest": "12_DiningCut",
+      "next": "14_ClassCut",
+      "meanAbsoluteDifference": 1.0815,
+      "nextDifference": 15.4186,
+      "uniqueMatch": true
+    },
+    {
+      "key": "17_Service",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "bb9db7fa7a23e098a024d20cafdccb4b150a91027f5b34407c69710acf58fce2",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "383f19cff7e249da2d4438d621769a242f0ad49fea9885752ba52f452c8b0365",
+      "nearest": "17_Service",
+      "next": "X15_Sweep",
+      "meanAbsoluteDifference": 1.6558,
+      "nextDifference": 38.6046,
+      "uniqueMatch": true
+    },
+    {
+      "key": "22_Tray",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "460ea01dce6421a5a525fe83533283b0be4deea3cebdbcfbb14d592e5d65bb47",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c14e2c13b74d9ff2fc6b8e80007863ebb354ec9f9bd2c98c5f8b6c6e8a1f32a4",
+      "nearest": "22_Tray",
+      "next": "14_ClassCut",
+      "meanAbsoluteDifference": 1.0964,
+      "nextDifference": 32.9992,
+      "uniqueMatch": true
+    },
+    {
+      "key": "13_Classroom",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "3d1ca803c4d6967f75ba1ee6f83c49f906778f46170033e57a7e8ab3009b2843",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "c9dbc7515f29792918c3c385461db7aeeaa1a17e77ce0954814e4e10aef7bf2d",
+      "nearest": "13_Classroom",
+      "next": "11_Dining",
+      "meanAbsoluteDifference": 1.8768,
+      "nextDifference": 32.0428,
+      "uniqueMatch": true
+    },
+    {
+      "key": "14_ClassCut",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "7ad1484df287c81231634e80e1bdb11d5043c583029431dad05e989a2c5dfc0f",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "a91e9b0bb25767da71a8f6d1bd9453efedddb7327c596653c89d6cdcb8775d0e",
+      "nearest": "14_ClassCut",
+      "next": "12_DiningCut",
+      "meanAbsoluteDifference": 0.9703,
+      "nextDifference": 15.4918,
+      "uniqueMatch": true
+    },
+    {
+      "key": "18_Lesson",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "79f7659915f17e10b40efd6d041f4bd9bb6090a193579221fcae068090f1cc55",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "70f32dbf6e87311352759923a9e5213e30ed233c8a1974ce4927eb7b9a317491",
+      "nearest": "18_Lesson",
+      "next": "17_Service",
+      "meanAbsoluteDifference": 1.4838,
+      "nextDifference": 42.1135,
+      "uniqueMatch": true
+    },
+    {
+      "key": "23_Notebook",
+      "size": [
+        2560,
+        1600
+      ],
+      "sha256": "692019be962c8d6df47d67c753432205820868ce38d60c2ea009bddce8551af5",
+      "referenceSize": [
+        820,
+        512
+      ],
+      "referenceSha256": "f20693842fafdf97308c32d2a2381169c38cce22b8e5fbba459ee5bbd40c3440",
+      "nearest": "23_Notebook",
+      "next": "14_ClassCut",
+      "meanAbsoluteDifference": 1.1714,
+      "nextDifference": 36.2188,
+      "uniqueMatch": true
+    }
+  ]
+}

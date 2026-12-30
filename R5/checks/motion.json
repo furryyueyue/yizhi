@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "id": "A",
+      "allThreeCollected": true,
+      "steps": 1057
+    },
+    {
+      "id": "B",
+      "allThreeCollected": true,
+      "steps": 841
+    },
+    {
+      "id": "C",
+      "allThreeCollected": true,
+      "steps": 950
+    },
+    {
+      "id": "D",
+      "allThreeCollected": true,
+      "steps": 1065
+    },
+    {
+      "id": "E",
+      "allThreeCollected": true,
+      "steps": 916
+    },
+    {
+      "id": "F",
+      "allThreeCollected": true,
+      "steps": 772
+    }
+  ],
+  "uniquePickups": 18,
+  "doubleJumpPrevented": true,
+  "persistedSetRestored": true,
+  "diagonalLimit": true,
+  "collidersAndBounds": true,
+  "independentOverviews": true,
+  "rehearsalAndStressSteps": 22655,
+  "seed": 71921
+}

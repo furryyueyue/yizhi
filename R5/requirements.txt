@@ -1,0 +1,7 @@
+# External Python, NOT Blender's internal Python.
+# Assembly of the offline viewer and contact sheet, with WebP support.
+Pillow==13.0.0
+# Font subset reproduction, optional for normal builds.
+fonttools==4.61.1
+# Optional offline browser checks. An existing Chromium executable is required.
+playwright==1.62.0

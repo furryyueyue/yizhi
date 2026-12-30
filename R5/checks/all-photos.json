@@ -1,0 +1,162 @@
+{
+  "file": "Yizhi-Daylight-Play.html",
+  "sha256": "90d8bc8021bb4fa4e45eb620967fe4165e8d7d7c6fb7fe6ec7edbc4ec8da4341",
+  "entry": "File API via Blob URL",
+  "offline": true,
+  "physicalPhoneTested": false,
+  "chromium": "156.0.8078.79",
+  "photos": [
+    {
+      "card": "A",
+      "title": "行政楼",
+      "sha256": "734bdd2313f8ec3ffa84614eaedb997d51f4ebd927a38aa8d290a35fd449a364",
+      "width": 960,
+      "height": 600,
+      "contrast": 38.53,
+      "bytes": 570513
+    },
+    {
+      "card": "B",
+      "title": "白廊双翼",
+      "sha256": "aa4488058bdb26bd81ff4e1043b3e6d4819a598ca0231db7a3c24c2e06366a3f",
+      "width": 960,
+      "height": 600,
+      "contrast": 38.39,
+      "bytes": 478471
+    },
+    {
+      "card": "C",
+      "title": "乐膳坊",
+      "sha256": "e7e52544c9814d75f1a5d839cb18aaef6f16eec46fdc28c724dcf8dad6ff556e",
+      "width": 960,
+      "height": 600,
+      "contrast": 44.06,
+      "bytes": 640736
+    },
+    {
+      "card": "D",
+      "title": "体育馆",
+      "sha256": "c6e678a565d18a1269ea790a57c5ef7029481fb3baed31918626fc2234a5662c",
+      "width": 960,
+      "height": 600,
+      "contrast": 44.22,
+      "bytes": 576012
+    },
+    {
+      "card": "P",
+      "title": "水岸与小亭",
+      "sha256": "a14357dd7595ed887ff1f2c7df7bbc8a8aa7c94df514f21d97061c5a5d2600e1",
+      "width": 960,
+      "height": 600,
+      "contrast": 47.7,
+      "bytes": 476439
+    },
+    {
+      "card": "K",
+      "title": "三翼庭院",
+      "sha256": "a3eca3455a6370b3ca7eee4eb420656137ffd6ba114867d1b0d0b3e309d3b37e",
+      "width": 960,
+      "height": 600,
+      "contrast": 35.02,
+      "bytes": 464693
+    },
+    {
+      "card": "R",
+      "title": "生活楼群",
+      "sha256": "7de31893a245071e727ebacac164fefa1b3c10a03c2058612d0c27240dc94cda",
+      "width": 960,
+      "height": 600,
+      "contrast": 43.54,
+      "bytes": 486104
+    },
+    {
+      "card": "W",
+      "title": "实训组团",
+      "sha256": "24647927980da5d00b1d8f210e22a225636c244e42b704062805e5de487327f1",
+      "width": 960,
+      "height": 600,
+      "contrast": 42.46,
+      "bytes": 496781
+    },
+    {
+      "card": "S",
+      "title": "田径场",
+      "sha256": "7e2983c7cf434cf51c682fe1c3ab9350d4ef478eeb7556099d4be4d5c451d112",
+      "width": 960,
+      "height": 600,
+      "contrast": 49.88,
+      "bytes": 571098
+    },
+    {
+      "card": "H",
+      "title": "篮球场",
+      "sha256": "fcd69025402d53ff7c0af9fde2354ed39ce2d9e21d416478162d52f8cad8b371",
+      "width": 960,
+      "height": 600,
+      "contrast": 37.3,
+      "bytes": 387206
+    },
+    {
+      "card": "L",
+      "title": "弧窗图书楼",
+      "sha256": "2614252b30e5694757fb0d03d50e2f1bd9ccb5fa98808f98c503200f6cf3a27d",
+      "width": 960,
+      "height": 600,
+      "contrast": 47.09,
+      "bytes": 504342
+    },
+    {
+      "card": "V",
+      "title": "排球场",
+      "sha256": "1b13e74fae67e848af01265b8833ea7ae7fe839667983c7401787e61bfb3dba2",
+      "width": 960,
+      "height": 600,
+      "contrast": 41.2,
+      "bytes": 332831
+    },
+    {
+      "card": "N",
+      "title": "珍膳坊",
+      "sha256": "64adf19b89482fa73bf07ae6d9d3234e287589eded7d42bcbf5a002b0539f5f9",
+      "width": 960,
+      "height": 600,
+      "contrast": 43.07,
+      "bytes": 360080
+    },
+    {
+      "card": "T",
+      "title": "斜向教学楼",
+      "sha256": "16d6351af7c99d1e28825023bf0a208bd72496d090abfa77d50b95bce52493df",
+      "width": 960,
+      "height": 600,
+      "contrast": 44.95,
+      "bytes": 489667
+    },
+    {
+      "card": "E",
+      "title": "虚构午间食堂",
+      "sha256": "5fe4590eeaa73d5b5d9f3c7036a9eb595bb84f2e665ba75e7dc5d927be515cd9",
+      "width": 960,
+      "height": 600,
+      "contrast": 41.12,
+      "bytes": 270902
+    },
+    {
+      "card": "F",
+      "title": "虚构几何教室",
+      "sha256": "d714ddf02018c743f5a61923333120ee2f75abecf86261bab627bff822edc6cb",
+      "width": 960,
+      "height": 600,
+      "contrast": 45.29,
+      "bytes": 306531
+    }
+  ],
+  "firstPerson": true,
+  "fullDetailPhotos": true,
+  "albumSize": 12,
+  "exportMatches": true,
+  "oldestExpired": true,
+  "latestFirst": true,
+  "errors": [],
+  "externalRequests": []
+}

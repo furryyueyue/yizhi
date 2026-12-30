@@ -1,0 +1,833 @@
+{
+  "raysPerFrame": 135,
+  "frames": [
+    {
+      "key": "X01_Campus",
+      "sky": 55,
+      "foliage": 9,
+      "hits": 80,
+      "near": 0,
+      "nearest": 1477.216,
+      "median": 1551.171,
+      "centreObjects": [
+        [
+          "X · 02 支路与人行铺面",
+          4
+        ],
+        [
+          "X · 带状水面和双重岛岸",
+          3
+        ],
+        [
+          "X · 模型层板",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X02_Garden",
+      "sky": 2,
+      "foliage": 27,
+      "hits": 133,
+      "near": 0,
+      "nearest": 151.734,
+      "median": 229.705,
+      "centreObjects": [
+        [
+          "X · 水面与叠石边",
+          9
+        ],
+        [
+          "X · 带状水面和双重岛岸",
+          4
+        ],
+        [
+          "X · 模型层板",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X03_Teaching",
+      "sky": 1,
+      "foliage": 14,
+      "hits": 134,
+      "near": 0,
+      "nearest": 179.333,
+      "median": 238.377,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.002",
+          4
+        ],
+        [
+          "X · 留白嵌线",
+          2
+        ],
+        [
+          "X · 模型层板",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X04_Living",
+      "sky": 38,
+      "foliage": 10,
+      "hits": 97,
+      "near": 0,
+      "nearest": 148.164,
+      "median": 214.211,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.023",
+          3
+        ],
+        [
+          "X · 厚端墙与开框.048",
+          2
+        ],
+        [
+          "X · 双道女儿墙.025",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X05_Field",
+      "sky": 41,
+      "foliage": 12,
+      "hits": 94,
+      "near": 0,
+      "nearest": 229.62,
+      "median": 341.559,
+      "centreObjects": [
+        [
+          "X · 草坪分带",
+          7
+        ],
+        [
+          "X · 跑道与缓冲带",
+          5
+        ],
+        [
+          "X · 浅植池与草岛",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "X06_Oval",
+      "sky": 39,
+      "foliage": 5,
+      "hits": 96,
+      "near": 0,
+      "nearest": 15.198,
+      "median": 18.091,
+      "centreObjects": [
+        [
+          "X · 错层竖向遮阳板",
+          16
+        ],
+        [
+          "X · 椭圆楼板与封闭内核",
+          14
+        ],
+        [
+          "X · 图书楼前阶与牌座",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X07_Craft",
+      "sky": 17,
+      "foliage": 27,
+      "hits": 118,
+      "near": 0,
+      "nearest": 126.586,
+      "median": 164.792,
+      "centreObjects": [
+        [
+          "X · 屋面分缝与凸起.022",
+          4
+        ],
+        [
+          "X · 双道女儿墙.021",
+          4
+        ],
+        [
+          "X · 模型层板",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X08_Gates",
+      "sky": 42,
+      "foliage": 20,
+      "hits": 93,
+      "near": 0,
+      "nearest": 40.472,
+      "median": 115.206,
+      "centreObjects": [
+        [
+          "X · 广场 · 模数分区",
+          4
+        ],
+        [
+          "A · 通高梁柱",
+          4
+        ],
+        [
+          "A · 连续水平窗带",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "X09_Arcades",
+      "sky": 18,
+      "foliage": 33,
+      "hits": 117,
+      "near": 0,
+      "nearest": 7.159,
+      "median": 16.256,
+      "centreObjects": [
+        [
+          "B · 乔木 / tree 3.003",
+          7
+        ],
+        [
+          "B · 乔木 / tree 1",
+          6
+        ],
+        [
+          "X · 立面大框与挑檐.006",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X10_Ball",
+      "sky": 3,
+      "foliage": 21,
+      "hits": 132,
+      "near": 0,
+      "nearest": 92.306,
+      "median": 165.21,
+      "centreObjects": [
+        [
+          "X · 场面.003",
+          4
+        ],
+        [
+          "X · 场间分带",
+          3
+        ],
+        [
+          "X · 01 浅灰水泥路",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X11_Terrace",
+      "sky": 25,
+      "foliage": 18,
+      "hits": 110,
+      "near": 0,
+      "nearest": 64.2,
+      "median": 86.104,
+      "centreObjects": [
+        [
+          "C · 横屏和侧框",
+          6
+        ],
+        [
+          "X · 留白嵌线",
+          4
+        ],
+        [
+          "C · 封闭体与挑台",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X12_Park",
+      "sky": 21,
+      "foliage": 20,
+      "hits": 114,
+      "near": 0,
+      "nearest": 37.957,
+      "median": 62.464,
+      "centreObjects": [
+        [
+          "X · 水面与叠石边",
+          21
+        ],
+        [
+          "X · 临水露天阶台",
+          2
+        ],
+        [
+          "X · 带状水面和双重岛岸",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X13_Loggia",
+      "sky": 17,
+      "foliage": 7,
+      "hits": 118,
+      "near": 0,
+      "nearest": 11.532,
+      "median": 17.537,
+      "centreObjects": [
+        [
+          "X · 板窗 04-05.030",
+          6
+        ],
+        [
+          "X · 板窗 04-06.030",
+          5
+        ],
+        [
+          "X · 板窗 03-05.042",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X14_Wings",
+      "sky": 18,
+      "foliage": 22,
+      "hits": 117,
+      "near": 0,
+      "nearest": 127.664,
+      "median": 194.928,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.005",
+          3
+        ],
+        [
+          "X · 模型层板",
+          3
+        ],
+        [
+          "X · 水面与叠石边",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X15_Sweep",
+      "sky": 94,
+      "foliage": 8,
+      "hits": 41,
+      "near": 0,
+      "nearest": 746.166,
+      "median": 890.014,
+      "centreObjects": [
+        [
+          "X · 模型层板",
+          4
+        ],
+        [
+          "X · 02 支路与人行铺面",
+          2
+        ],
+        [
+          "X · 西侧水色与浅波",
+          1
+        ]
+      ]
+    },
+    {
+      "key": "X16_Ground",
+      "sky": 40,
+      "foliage": 11,
+      "hits": 95,
+      "near": 0,
+      "nearest": 11.746,
+      "median": 48.328,
+      "centreObjects": [
+        [
+          "A · 檐带与跨桥实体",
+          6
+        ],
+        [
+          "A · 立面 · 连通三层深窗槽",
+          5
+        ],
+        [
+          "A · 连续水平窗带",
+          5
+        ]
+      ]
+    },
+    {
+      "key": "X17_Roof",
+      "sky": 28,
+      "foliage": 17,
+      "hits": 107,
+      "near": 0,
+      "nearest": 13.884,
+      "median": 22.081,
+      "centreObjects": [
+        [
+          "X · 瓦楞和围坐",
+          8
+        ],
+        [
+          "X · 双层弯折屋面",
+          8
+        ],
+        [
+          "X · 柱枋与石基",
+          7
+        ]
+      ]
+    },
+    {
+      "key": "X18_Hoop",
+      "sky": 38,
+      "foliage": 16,
+      "hits": 97,
+      "near": 0,
+      "nearest": 7.39,
+      "median": 26.818,
+      "centreObjects": [
+        [
+          "X · 篮架.020",
+          10
+        ],
+        [
+          "D · 分片幕墙.002",
+          4
+        ],
+        [
+          "D · 乔木 / tree 3.002",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X19_Volley",
+      "sky": 24,
+      "foliage": 15,
+      "hits": 111,
+      "near": 0,
+      "nearest": 95.278,
+      "median": 130.764,
+      "centreObjects": [
+        [
+          "X · 小场地",
+          2
+        ],
+        [
+          "X · 排球场地.006",
+          2
+        ],
+        [
+          "X · 排球场地.005",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X20_Diagonal",
+      "sky": 2,
+      "foliage": 14,
+      "hits": 133,
+      "near": 0,
+      "nearest": 91.621,
+      "median": 124.954,
+      "centreObjects": [
+        [
+          "X · 厚端墙与开框.010",
+          5
+        ],
+        [
+          "X · 厚端墙与开框.008",
+          5
+        ],
+        [
+          "X · 模型层板",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "X21_Halls",
+      "sky": 26,
+      "foliage": 20,
+      "hits": 109,
+      "near": 0,
+      "nearest": 133.339,
+      "median": 191.567,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.014",
+          3
+        ],
+        [
+          "X · 01 浅灰水泥路",
+          2
+        ],
+        [
+          "C · 屋顶轮廓摘录",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X22_Workshop",
+      "sky": 30,
+      "foliage": 3,
+      "hits": 105,
+      "near": 0,
+      "nearest": 28.828,
+      "median": 47.334,
+      "centreObjects": [
+        [
+          "X · 屋面分缝与凸起.020",
+          12
+        ],
+        [
+          "X · 双道女儿墙.021",
+          5
+        ],
+        [
+          "X · 双道女儿墙.020",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "X23_South",
+      "sky": 41,
+      "foliage": 13,
+      "hits": 94,
+      "near": 0,
+      "nearest": 280.301,
+      "median": 368.995,
+      "centreObjects": [
+        [
+          "X · 广场 · 模数分区",
+          4
+        ],
+        [
+          "X · 模型层板",
+          3
+        ],
+        [
+          "X · 浅植池与草岛",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X24_Courts",
+      "sky": 42,
+      "foliage": 0,
+      "hits": 93,
+      "near": 0,
+      "nearest": 12.896,
+      "median": 22.006,
+      "centreObjects": [
+        [
+          "X · 连廊梁与板.003",
+          5
+        ],
+        [
+          "X · 栏板和细杆.002",
+          2
+        ],
+        [
+          "X · 板窗 05-11.002",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X25_Upper",
+      "sky": 45,
+      "foliage": 8,
+      "hits": 90,
+      "near": 0,
+      "nearest": 144.775,
+      "median": 192.319,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.028",
+          4
+        ],
+        [
+          "X · 01 浅灰水泥路",
+          2
+        ],
+        [
+          "X · 模型层板",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X26_West",
+      "sky": 39,
+      "foliage": 13,
+      "hits": 96,
+      "near": 0,
+      "nearest": 28.168,
+      "median": 43.245,
+      "centreObjects": [
+        [
+          "X · 厚端墙与开框.030",
+          12
+        ],
+        [
+          "X · 双道女儿墙.015",
+          9
+        ],
+        [
+          "X · 立面大框与挑檐.011",
+          6
+        ]
+      ]
+    },
+    {
+      "key": "X27_East",
+      "sky": 0,
+      "foliage": 14,
+      "hits": 135,
+      "near": 0,
+      "nearest": 59.285,
+      "median": 90.998,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.016",
+          8
+        ],
+        [
+          "X · 双道女儿墙.014",
+          7
+        ],
+        [
+          "X · 立面大框与挑檐.010",
+          6
+        ]
+      ]
+    },
+    {
+      "key": "X28_Auto",
+      "sky": 0,
+      "foliage": 37,
+      "hits": 135,
+      "near": 0,
+      "nearest": 32.225,
+      "median": 58.942,
+      "centreObjects": [
+        [
+          "X · 圆形训练台",
+          14
+        ],
+        [
+          "X · 广场 · 模数分区",
+          4
+        ],
+        [
+          "X · 01 浅灰水泥路",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X29_Car",
+      "sky": 6,
+      "foliage": 23,
+      "hits": 129,
+      "near": 0,
+      "nearest": 6.031,
+      "median": 10.156,
+      "centreObjects": [
+        [
+          "X · 覆面与车顶",
+          8
+        ],
+        [
+          "X · 一体窗带",
+          8
+        ],
+        [
+          "X · 圆形训练台",
+          6
+        ]
+      ]
+    },
+    {
+      "key": "X30_Labs",
+      "sky": 0,
+      "foliage": 11,
+      "hits": 135,
+      "near": 0,
+      "nearest": 56.621,
+      "median": 86.122,
+      "centreObjects": [
+        [
+          "X · 双道女儿墙.017",
+          10
+        ],
+        [
+          "X · 立面大框与挑檐.013",
+          3
+        ],
+        [
+          "X · 屋面分缝与凸起.017",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X31_Info",
+      "sky": 28,
+      "foliage": 26,
+      "hits": 107,
+      "near": 0,
+      "nearest": 44.372,
+      "median": 66.642,
+      "centreObjects": [
+        [
+          "X · 立面大框与挑檐.014",
+          4
+        ],
+        [
+          "X · 双道女儿墙.018",
+          3
+        ],
+        [
+          "X · 冠群 286",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X32_Suite",
+      "sky": 23,
+      "foliage": 22,
+      "hits": 112,
+      "near": 0,
+      "nearest": 142.682,
+      "median": 199.21,
+      "centreObjects": [
+        [
+          "X · 屋面分缝与凸起.022",
+          5
+        ],
+        [
+          "X · 广场 · 模数分区",
+          5
+        ],
+        [
+          "X · 浅植池与草岛",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X33_Shade",
+      "sky": 32,
+      "foliage": 19,
+      "hits": 103,
+      "near": 0,
+      "nearest": 11.103,
+      "median": 13.916,
+      "centreObjects": [
+        [
+          "X · 行道树 245",
+          12
+        ],
+        [
+          "X · 板窗 01-01.001",
+          3
+        ],
+        [
+          "X · 模型层板",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "X34_Street",
+      "sky": 24,
+      "foliage": 9,
+      "hits": 111,
+      "near": 0,
+      "nearest": 11.459,
+      "median": 26.146,
+      "centreObjects": [
+        [
+          "X · 01 浅灰水泥路",
+          4
+        ],
+        [
+          "X · 洋紫荆 228",
+          3
+        ],
+        [
+          "X · 厚端墙与开框.052",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X35_Concrete",
+      "sky": 44,
+      "foliage": 25,
+      "hits": 91,
+      "near": 0,
+      "nearest": 4.971,
+      "median": 21.022,
+      "centreObjects": [
+        [
+          "X · 01 浅灰水泥路",
+          5
+        ],
+        [
+          "X · 行道树 135",
+          4
+        ],
+        [
+          "X · 行道树 136",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "X36_Promenade",
+      "sky": 33,
+      "foliage": 33,
+      "hits": 102,
+      "near": 0,
+      "nearest": 20.931,
+      "median": 32.076,
+      "centreObjects": [
+        [
+          "X · 带状水面和双重岛岸",
+          9
+        ],
+        [
+          "X · 柱枋与石基",
+          6
+        ],
+        [
+          "X · 瓦楞和围坐",
+          6
+        ]
+      ]
+    }
+  ]
+}

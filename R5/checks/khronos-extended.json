@@ -1,0 +1,25 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "files": [
+    {
+      "file": "Yizhi-Campus-R5.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    },
+    {
+      "file": "Xiaoyan.glb",
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "truncated": false,
+      "counts": {},
+      "first": {}
+    }
+  ]
+}

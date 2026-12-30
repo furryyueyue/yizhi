@@ -1,0 +1,557 @@
+{
+  "raysPerFrame": 135,
+  "frames": [
+    {
+      "key": "00_Collection",
+      "sky": 85,
+      "foliage": 3,
+      "hits": 50,
+      "near": 0,
+      "nearest": 222.356,
+      "median": 256.748,
+      "centreObjects": [
+        [
+          "D · 层叠底座 / laminated board",
+          2
+        ],
+        [
+          "D · 深灰屋盖与浅色分带",
+          2
+        ],
+        [
+          "C · 层叠底座 / laminated board",
+          1
+        ]
+      ]
+    },
+    {
+      "key": "01_Bridge",
+      "sky": 59,
+      "foliage": 4,
+      "hits": 76,
+      "near": 0,
+      "nearest": 81.628,
+      "median": 100.341,
+      "centreObjects": [
+        [
+          "A · 连续水平窗带",
+          6
+        ],
+        [
+          "A · 立面 · 连通三层深窗槽",
+          5
+        ],
+        [
+          "A · 前庭细缝铺板",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "02_Fins",
+      "sky": 45,
+      "foliage": 0,
+      "hits": 90,
+      "near": 0,
+      "nearest": 45.682,
+      "median": 54.681,
+      "centreObjects": [
+        [
+          "A · 竖格 19",
+          4
+        ],
+        [
+          "A · 竖格 24",
+          4
+        ],
+        [
+          "A · 竖格 26",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "03_Wall",
+      "sky": 18,
+      "foliage": 13,
+      "hits": 117,
+      "near": 0,
+      "nearest": 25.133,
+      "median": 40.756,
+      "centreObjects": [
+        [
+          "A · 题字外墙",
+          15
+        ],
+        [
+          "A · 廊段轮廓",
+          6
+        ],
+        [
+          "A · 幕墙玻璃与分格",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "19_Elevation",
+      "sky": 60,
+      "foliage": 5,
+      "hits": 75,
+      "near": 0,
+      "nearest": 89.508,
+      "median": 110.063,
+      "centreObjects": [
+        [
+          "A · 连续水平窗带",
+          8
+        ],
+        [
+          "A · 立面 · 连通三层深窗槽",
+          5
+        ],
+        [
+          "A · 通高梁柱",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "15_Piers",
+      "sky": 9,
+      "foliage": 0,
+      "hits": 126,
+      "near": 0,
+      "nearest": 23.007,
+      "median": 30.626,
+      "centreObjects": [
+        [
+          "A · 通高梁柱",
+          21
+        ],
+        [
+          "A · 檐带与跨桥实体",
+          6
+        ],
+        [
+          "A · 立面 · 连通三层深窗槽.001",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "04_Court",
+      "sky": 13,
+      "foliage": 12,
+      "hits": 122,
+      "near": 0,
+      "nearest": 10.176,
+      "median": 17.442,
+      "centreObjects": [
+        [
+          "B · 梁板与圆柱",
+          3
+        ],
+        [
+          "B · 乔木 / tree 1",
+          2
+        ],
+        [
+          "B · 乔木 / tree 3.003",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "05_Arcade",
+      "sky": 4,
+      "foliage": 11,
+      "hits": 131,
+      "near": 0,
+      "nearest": 10.716,
+      "median": 15.594,
+      "centreObjects": [
+        [
+          "B · 开口墙与悬挑板.025",
+          5
+        ],
+        [
+          "B · 窗框和气窗.025",
+          5
+        ],
+        [
+          "B · 开口墙与悬挑板.022",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "06_Towers",
+      "sky": 59,
+      "foliage": 9,
+      "hits": 76,
+      "near": 0,
+      "nearest": 49.954,
+      "median": 61.478,
+      "centreObjects": [
+        [
+          "B · 宽端墙与横槽.001",
+          6
+        ],
+        [
+          "B · 塔体与中空天框",
+          3
+        ],
+        [
+          "B · 竖向幕墙与窗格.001",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "20_Columns",
+      "sky": 31,
+      "foliage": 0,
+      "hits": 104,
+      "near": 0,
+      "nearest": 10.356,
+      "median": 13.807,
+      "centreObjects": [
+        [
+          "B · 梁板与圆柱",
+          19
+        ],
+        [
+          "B · 透空栏杆",
+          4
+        ],
+        [
+          "B · 开口墙与悬挑板.027",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "07_Crescent",
+      "sky": 39,
+      "foliage": 12,
+      "hits": 96,
+      "near": 0,
+      "nearest": 42.458,
+      "median": 54.035,
+      "centreObjects": [
+        [
+          "C · 横屏和侧框",
+          6
+        ],
+        [
+          "C · 屋顶轮廓摘录",
+          4
+        ],
+        [
+          "C · 鼻口压条",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "08_Louvres",
+      "sky": 0,
+      "foliage": 22,
+      "hits": 135,
+      "near": 0,
+      "nearest": 10.855,
+      "median": 21.094,
+      "centreObjects": [
+        [
+          "C · 弧面分窗.002",
+          10
+        ],
+        [
+          "C · 两侧白翼板.002",
+          6
+        ],
+        [
+          "C · 两侧白翼板.001",
+          5
+        ]
+      ]
+    },
+    {
+      "key": "21_Curve",
+      "sky": 47,
+      "foliage": 11,
+      "hits": 88,
+      "near": 0,
+      "nearest": 39.945,
+      "median": 49.256,
+      "centreObjects": [
+        [
+          "C · 封闭体与挑台",
+          8
+        ],
+        [
+          "C · 层叠底座 / laminated board",
+          4
+        ],
+        [
+          "C · 屋顶轮廓摘录",
+          3
+        ]
+      ]
+    },
+    {
+      "key": "16_Stair",
+      "sky": 31,
+      "foliage": 10,
+      "hits": 104,
+      "near": 0,
+      "nearest": 9.468,
+      "median": 17.706,
+      "centreObjects": [
+        [
+          "C · 凹入玻璃面 2",
+          6
+        ],
+        [
+          "C · 四道管状扶手",
+          5
+        ],
+        [
+          "C · 横屏和侧框",
+          5
+        ]
+      ]
+    },
+    {
+      "key": "09_Hall",
+      "sky": 49,
+      "foliage": 13,
+      "hits": 86,
+      "near": 0,
+      "nearest": 45.962,
+      "median": 56.372,
+      "centreObjects": [
+        [
+          "D · 分片幕墙",
+          12
+        ],
+        [
+          "D · 连续挑檐与厚柱",
+          11
+        ],
+        [
+          "D · 深灰屋盖与浅色分带",
+          7
+        ]
+      ]
+    },
+    {
+      "key": "10_Courtline",
+      "sky": 16,
+      "foliage": 22,
+      "hits": 119,
+      "near": 0,
+      "nearest": 16.202,
+      "median": 23.814,
+      "centreObjects": [
+        [
+          "D · 连续挑檐与厚柱.003",
+          8
+        ],
+        [
+          "D · 乔木 / tree 1",
+          8
+        ],
+        [
+          "D · 分片幕墙.003",
+          7
+        ]
+      ]
+    },
+    {
+      "key": "11_Dining",
+      "sky": 17,
+      "foliage": 0,
+      "hits": 118,
+      "near": 0,
+      "nearest": 4.419,
+      "median": 9.353,
+      "centreObjects": [
+        [
+          "E · 台身与分块.002",
+          6
+        ],
+        [
+          "E · 条屏与柱框",
+          5
+        ],
+        [
+          "E · 地板 · 真实分缝",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "12_DiningCut",
+      "sky": 77,
+      "foliage": 0,
+      "hits": 58,
+      "near": 0,
+      "nearest": 14.948,
+      "median": 20.949,
+      "centreObjects": [
+        [
+          "E · 地板 · 真实分缝",
+          15
+        ],
+        [
+          "E · 薄梁与轨道",
+          4
+        ],
+        [
+          "E · 层叠底座 / laminated board",
+          2
+        ]
+      ]
+    },
+    {
+      "key": "17_Service",
+      "sky": 3,
+      "foliage": 0,
+      "hits": 132,
+      "near": 0,
+      "nearest": 2.127,
+      "median": 6.914,
+      "centreObjects": [
+        [
+          "E · 台身与分块.002",
+          13
+        ],
+        [
+          "E · 台身与分块.001",
+          7
+        ],
+        [
+          "E · 字楣与层搁板.002",
+          6
+        ]
+      ]
+    },
+    {
+      "key": "22_Tray",
+      "sky": 0,
+      "foliage": 0,
+      "hits": 135,
+      "near": 2,
+      "nearest": 1.557,
+      "median": 3.53,
+      "centreObjects": [
+        [
+          "E · 桌面.002",
+          13
+        ],
+        [
+          "E · 地板 · 真实分缝",
+          8
+        ],
+        [
+          "E · 餐盘与叠碗.002",
+          5
+        ]
+      ]
+    },
+    {
+      "key": "13_Classroom",
+      "sky": 16,
+      "foliage": 0,
+      "hits": 119,
+      "near": 0,
+      "nearest": 2.363,
+      "median": 7.789,
+      "centreObjects": [
+        [
+          "F · 切面墙与侧窗洞",
+          7
+        ],
+        [
+          "F · 双联黑板",
+          6
+        ],
+        [
+          "F · 地板 · 真实分缝",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "14_ClassCut",
+      "sky": 88,
+      "foliage": 0,
+      "hits": 47,
+      "near": 0,
+      "nearest": 14.843,
+      "median": 20.208,
+      "centreObjects": [
+        [
+          "F · 地板 · 真实分缝",
+          6
+        ],
+        [
+          "F · 灯架",
+          4
+        ],
+        [
+          "F · 双联黑板",
+          4
+        ]
+      ]
+    },
+    {
+      "key": "18_Lesson",
+      "sky": 2,
+      "foliage": 0,
+      "hits": 133,
+      "near": 0,
+      "nearest": 2.107,
+      "median": 5.371,
+      "centreObjects": [
+        [
+          "F · 双联黑板",
+          17
+        ],
+        [
+          "F · 切面墙与侧窗洞",
+          6
+        ],
+        [
+          "F · 讲桌圆角台面",
+          6
+        ]
+      ]
+    },
+    {
+      "key": "23_Notebook",
+      "sky": 0,
+      "foliage": 0,
+      "hits": 135,
+      "near": 36,
+      "nearest": 1.216,
+      "median": 2.14,
+      "centreObjects": [
+        [
+          "F · 课桌台面与收纳层.003",
+          15
+        ],
+        [
+          "F · 地板 · 真实分缝",
+          6
+        ],
+        [
+          "F · 练习册与文具.002",
+          5
+        ]
+      ]
+    }
+  ]
+}

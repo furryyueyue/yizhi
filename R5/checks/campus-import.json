@@ -1,0 +1,10 @@
+{
+  "blender": "4.3.2",
+  "file": "Yizhi-Campus-R5.glb",
+  "sha256": "9e8ed76b54766949c31e3bfd0f65922a8784a965adeb531ca73cc0fa6e7ea34e",
+  "standalone": true,
+  "comparedWorldMatrices": 7452,
+  "maxAbsoluteError": 3.814e-05,
+  "triangles": 10215083,
+  "roots": 1
+}
