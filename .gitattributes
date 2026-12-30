@@ -6,3 +6,7 @@ R5/**/*.glb binary
 R5/**/*.otf binary
 R5/*.html linguist-generated=true
 R5/checks/** linguist-generated=true
+
+# Keep the existing research collection out of source-code archives.
+research export-ignore
+research/** export-ignore
