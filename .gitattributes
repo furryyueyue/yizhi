@@ -10,3 +10,9 @@ R5/checks/** linguist-generated=true
 # Keep the existing research collection out of source-code archives.
 research export-ignore
 research/** export-ignore
+
+# The full project already contains the uncompressed files.
+downloads export-ignore
+downloads/** export-ignore
+downloads/*.zip binary
+downloads/SHA256SUMS.txt text eol=lf
