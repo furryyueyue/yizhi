@@ -1,12 +1,22 @@
 # 柳州市第一职业技术学校 · 实拍素材
 
-收录 35 张独立照片、31 张含实拍的图文长图和 5 部无声视频及其预览图。优先看 [校园航拍](https://www.bilibili.com/video/BV1qZ4y1C7Qe/)、[门楼正面](https://www.bilibili.com/video/BV1oP4y1T7Tf/?t=180) 和 [校方年度摄影集](https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html)。
+本次新增 35 张独立照片、31 张含实拍的图文长图和 5 部无声视频及其预览图。优先看 [校园航拍](https://www.bilibili.com/video/BV1qZ4y1C7Qe/)、[门楼正面](https://www.bilibili.com/video/BV1oP4y1T7Tf/?t=180) 和 [校方年度摄影集](https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html)。
 
 [单张照片](photos/) · [图文长图](features/) · [视频文件](videos/) · [视频预览](previews/) · [离线图册](index.html)
 
 图片保留网页提供的文件内容。视频保留平台提供的 H.264 画面轨，使用 MP4 扩展名，未转码，不含音轨。点击下方视频标题可前往原发布页。
 
-[既有素材与使用说明](../README.md)
+## 原有实拍与参考归档
+
+| 文件 | 内容 |
+| --- | --- |
+| [原始素材](user-originals.zip) | 用户提供的实拍照片、视频及早期参考图 |
+| [去重后的实拍素材](2026-12-24-user-originals-deduplicated.zip) | 2026 年 12 月补充的 49 份文件，详见[去重清单](2026-12-24-dedup-manifest.md) |
+| [参考静帧](public-reference-stills.zip) | 早期校园视频与图文中的参考画面 |
+| [补充静帧](2026-supplement-stills.zip) | 门楼、教学楼及校园春景 |
+| [参考笔记](reference-notes.md) | 原有来源、日期和建筑外观记录 |
+
+以上归档与说明保留原文件内容。请按原有用途查阅，转载前另行确认授权。
 
 ## 视频取景
 
@@ -118,4 +128,4 @@
 
 照片、视频及图文资料的权利归原作者或发布方。仅供个人查阅和外观核对。使用前请确认版权及肖像授权。长图包含文字、排版或多张照片，保留原始版面。校史资料可能混有旧址。未标日期的资料仅作历史参考。
 
-[完整清单与校验值](catalog.json) · [原有参考笔记](../reference-notes.md)
+[完整清单与校验值](catalog.json) · [原有参考笔记](reference-notes.md)
