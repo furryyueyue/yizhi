@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>柳州市第一职业技术学校 · 校园实拍索引</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#193c39;font:16px/1.55 system-ui,sans-serif}header,main{max-width:1420px;margin:auto;padding:0 4vw}
+header{padding-top:42px}h1{font-size:clamp(28px,4vw,48px);margin:6px 0;letter-spacing:-1px}p{margin:.45em 0}small,.meta{color:#546d65;font-size:14px}a{color:#006a61;text-underline-offset:4px}nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:24px 0}button,input{font:inherit;border-radius:6px;border:1px solid #c4cec6;padding:8px 14px;color:inherit;background:#fff}button{cursor:pointer}button[aria-pressed=true],button:hover{background:#15564c;color:#fff}input{margin-left:auto;max-width:100%}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(285px,100%),1fr));gap:24px 18px;padding-bottom:52px}
+article{background:white;border:1px solid #dedfd5;border-radius:10px;overflow:hidden;min-width:0}.info{padding:14px 16px}.thumb,.shot{aspect-ratio:16/10;display:block;overflow:hidden;background:#e0e7e2}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.shot{aspect-ratio:16/9;background-size:1000% 1000%;width:100%}
+h2{font-size:18px;margin:7px 0 12px}.links{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}.cues{display:grid;gap:8px;margin-top:16px;grid-template-columns:1fr 1fr;font-size:13px}.cues a{display:block}.cues a:hover{color:#99391c}article:has(.cues){align-self:start}.meta{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}#status{display:block;margin:0 0 14px}header>small{letter-spacing:2px;font-weight:600}button:focus-visible,a:focus-visible{outline:3px solid #e38b51}@media(max-width:740px){input{margin:6px 0 0;width:100%}header{padding-top:25px}button{padding:7px 10px}nav{padding:17px 0}}
+</style>
+<header><small>柳州市第一职业技术学校　/　建模参考</small><h1>校园实拍索引</h1>
+<p>点照片看原图，点视频预览帧跳转至哔哩哔哩对应位置。日期为发布日，拍摄时间可能更早。</p>
+<small>图片和预览帧可在素材包内离线查看。播放原片和访问来源页需要联网。请尊重作者版权和师生肖像权。</small>
+<nav><button aria-pressed="true">全部</button><button>单张照片</button><button>图文长图</button><button>视频</button><input type="search" placeholder="搜索门楼、食堂、年份…" aria-label="筛选内容"></nav>
+</header>
+<main><small id="status" aria-live="polite"></small><div id="grid"></div></main>
+<script>
+const rows=[
+ {
+  "id": "P111-01",
+  "group": "单张照片",
+  "label": "校门正面、校名石与门楼",
+  "date": "",
+  "source": "https://5b0988e595225.cdn.sohucs.com/images/20170910/b81cc99f60ad4368919c38a95e25fa29.jpeg",
+  "title": "搜狐图片服务器 · 仅据校名石确认",
+  "size": [
+   640,
+   424
+  ],
+  "path": "photos/P111-01.jpg"
+ },
+ {
+  "id": "P145-01",
+  "group": "单张照片",
+  "label": "草坪全景与白色楼群",
+  "date": "",
+  "source": "https://www.lzyzx.net/yzuserfiles/image/20130621/20130621103811_7812.jpg",
+  "title": "校方历史图片 · 原文日期不详",
+  "size": [
+   896,
+   600
+  ],
+  "path": "photos/P145-01.jpg"
+ },
+ {
+  "id": "P7460-02",
+  "group": "单张照片",
+  "label": "田径场全景、看台与连廊",
+  "date": "2022-01-07",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202201/t20220107_7460.html",
+  "title": "柳州市第一职业技术学校第三十五届 田径运动会暨文化艺术活动周圆满结束",
+  "embedded": 1,
+  "size": [
+   800,
+   450
+  ],
+  "path": "photos/P7460-02.png"
+ },
+ {
+  "id": "P7457-02",
+  "group": "单张照片",
+  "label": "雨后跑道和白色场馆外立面",
+  "date": "2022-01-07",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202201/t20220107_7457.html",
+  "title": "柳州市第一职业技术学校第三十五届 田径运动会暨文化艺术活动周开幕",
+  "embedded": 1,
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7457-02.jpg"
+ },
+ {
+  "id": "P7457-01",
+  "group": "单张照片",
+  "label": "主席台与教学楼之间的架空连廊",
+  "date": "2022-01-07",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202201/t20220107_7457.html",
+  "title": "柳州市第一职业技术学校第三十五届 田径运动会暨文化艺术活动周开幕",
+  "embedded": 0,
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7457-01.jpg"
+ },
+ {
+  "id": "P6754-02",
+  "group": "单张照片",
+  "label": "弯道、红砖楼梯间与连廊",
+  "date": "2019-11-05",
+  "source": "https://www.lzyzx.net/xydt/tbbd/201912/t20191227_6754.html",
+  "title": "凝聚青春力量 彰显“汽车”风采——交通运输系隆重举行2019年第一届田径运会",
+  "size": [
+   600,
+   450
+  ],
+  "path": "photos/P6754-02.png"
+ },
+ {
+  "id": "P6754-03",
+  "group": "单张照片",
+  "label": "蓝色看台与教学楼侧面",
+  "date": "2019-11-05",
+  "source": "https://www.lzyzx.net/xydt/tbbd/201912/t20191227_6754.html",
+  "title": "凝聚青春力量 彰显“汽车”风采——交通运输系隆重举行2019年第一届田径运会",
+  "size": [
+   600,
+   450
+  ],
+  "path": "photos/P6754-03.png"
+ },
+ {
+  "id": "P7296-04",
+  "group": "单张照片",
+  "label": "室内球馆改作比赛场地的全景",
+  "date": "2021-06-19",
+  "source": "https://www.lzyzx.net/qgjnds/dsdt/202106/t20210619_7296.html",
+  "title": "全国各地“技能大神”陆续抵柳 ——2021全国职业院校技能大赛（中职组）智能家居安装与维护赛项准备就绪！",
+  "size": [
+   800,
+   546
+  ],
+  "path": "photos/P7296-04.png"
+ },
+ {
+  "id": "P7297-01",
+  "group": "单张照片",
+  "label": "球馆屋顶桁架与侧窗",
+  "date": "2021-06-19",
+  "source": "https://www.lzyzx.net/qgjnds/dsdt/202106/t20210619_7297.html",
+  "title": "倒计时最后一天 选手、裁判、仲裁......看看大家都在忙些什么？",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7297-01.png"
+ },
+ {
+  "id": "P7298-01",
+  "group": "单张照片",
+  "label": "报告厅全景与吊顶",
+  "date": "2021-06-19",
+  "source": "https://www.lzyzx.net/qgjnds/dsdt/202106/t20210619_7298.html",
+  "title": "2021年全国职业院校技能大赛“智能家居安装与维护”赛项在我校顺利开幕！",
+  "size": [
+   800,
+   600
+  ],
+  "path": "photos/P7298-01.png"
+ },
+ {
+  "id": "P7297-04",
+  "group": "单张照片",
+  "label": "报告厅主席台",
+  "date": "2021-06-19",
+  "source": "https://www.lzyzx.net/qgjnds/dsdt/202106/t20210619_7297.html",
+  "title": "倒计时最后一天 选手、裁判、仲裁......看看大家都在忙些什么？",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7297-04.png"
+ },
+ {
+  "id": "P7298-04",
+  "group": "单张照片",
+  "label": "实训工位及设备",
+  "date": "2021-06-19",
+  "source": "https://www.lzyzx.net/qgjnds/dsdt/202106/t20210619_7298.html",
+  "title": "2021年全国职业院校技能大赛“智能家居安装与维护”赛项在我校顺利开幕！",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7298-04.png"
+ },
+ {
+  "id": "P6799-01",
+  "group": "单张照片",
+  "label": "食堂内部与立柱",
+  "date": "2020-01-06",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202001/t20200110_6799.html",
+  "title": "大赛点亮人生 技能绘就梦想柳州市一职校第三届食堂员工岗位技能比赛",
+  "size": [
+   600,
+   450
+  ],
+  "path": "photos/P6799-01.png"
+ },
+ {
+  "id": "P6876-01",
+  "group": "单张照片",
+  "label": "教室桌椅与窗带",
+  "date": "2020-07-02",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202007/t20200702_6876.html",
+  "title": "柳州市第一职业技术学校开展实训室疫情期间应急演练",
+  "size": [
+   800,
+   599
+  ],
+  "path": "photos/P6876-01.png"
+ },
+ {
+  "id": "P7375-01",
+  "group": "单张照片",
+  "label": "教学楼外廊与草坪",
+  "date": "2021-10-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202110/t20211012_7375.html",
+  "title": "柳州市教育局开学检查组到我校检查开学准备工作",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7375-01.png"
+ },
+ {
+  "id": "P7376-01",
+  "group": "单张照片",
+  "label": "公告栏与铺地",
+  "date": "2021-10-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202110/t20211012_7376.html",
+  "title": "新学期 新开始 | 校长覃海波带队检查开学准备工作",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7376-01.png"
+ },
+ {
+  "id": "P7376-03",
+  "group": "单张照片",
+  "label": "楼间道路与外墙",
+  "date": "2021-10-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202110/t20211012_7376.html",
+  "title": "新学期 新开始 | 校长覃海波带队检查开学准备工作",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7376-03.png"
+ },
+ {
+  "id": "P8894-04",
+  "group": "单张照片",
+  "label": "窗边花枝与方砖墙面",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-04.jpg"
+ },
+ {
+  "id": "P8894-14",
+  "group": "单张照片",
+  "label": "透过连廊望向暮色中的楼顶",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-14.jpg"
+ },
+ {
+  "id": "P8894-15",
+  "group": "单张照片",
+  "label": "树影、栏杆与落日",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-15.jpg"
+ },
+ {
+  "id": "P8894-16",
+  "group": "单张照片",
+  "label": "屋顶校名与竖向格栅",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   720
+  ],
+  "path": "photos/P8894-16.jpg"
+ },
+ {
+  "id": "P8894-02",
+  "group": "单张照片",
+  "label": "树梢逆光",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-02.jpg"
+ },
+ {
+  "id": "P8894-03",
+  "group": "单张照片",
+  "label": "绿叶与树干",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-03.jpg"
+ },
+ {
+  "id": "P8894-05",
+  "group": "单张照片",
+  "label": "紫花近景",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-05.jpg"
+ },
+ {
+  "id": "P8894-06",
+  "group": "单张照片",
+  "label": "红色花苞",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-06.jpg"
+ },
+ {
+  "id": "P8894-07",
+  "group": "单张照片",
+  "label": "花树树冠",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-07.jpg"
+ },
+ {
+  "id": "P8894-08",
+  "group": "单张照片",
+  "label": "斜伸的花枝",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-08.jpg"
+ },
+ {
+  "id": "P8894-09",
+  "group": "单张照片",
+  "label": "枝头粉花",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-09.jpg"
+ },
+ {
+  "id": "P8894-10",
+  "group": "单张照片",
+  "label": "逆光花苞",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-10.jpg"
+ },
+ {
+  "id": "P8894-11",
+  "group": "单张照片",
+  "label": "白色花簇",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-11.jpg"
+ },
+ {
+  "id": "P8894-12",
+  "group": "单张照片",
+  "label": "叶上水珠",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-12.jpg"
+ },
+ {
+  "id": "P8894-13",
+  "group": "单张照片",
+  "label": "草地落叶",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-13.jpg"
+ },
+ {
+  "id": "P8894-17",
+  "group": "单张照片",
+  "label": "金色花簇",
+  "date": "2024-11-18",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241118_8894.html",
+  "title": "在一职，过秋天 | 拾起一份“一职秋色”",
+  "size": [
+   1080,
+   718
+  ],
+  "path": "photos/P8894-17.jpg"
+ },
+ {
+  "id": "P7373-06",
+  "group": "单张照片",
+  "label": "广场砖铺地、路灯与树池",
+  "date": "2021-10-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202110/t20211012_7373.html",
+  "title": "我校开展2021年秋季学期开学前学校新冠肺炎疫情防控应急演练",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7373-06.png"
+ },
+ {
+  "id": "P7373-04",
+  "group": "单张照片",
+  "label": "会议室桌椅和地面",
+  "date": "2021-10-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202110/t20211012_7373.html",
+  "title": "我校开展2021年秋季学期开学前学校新冠肺炎疫情防控应急演练",
+  "size": [
+   800,
+   533
+  ],
+  "path": "photos/P7373-04.png"
+ },
+ {
+  "id": "L9754-01",
+  "group": "图文长图",
+  "label": "林荫路、操场、门楼广场和教学楼内院",
+  "date": "2026-03-06",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html",
+  "title": "定格2025 | 在一职的“闪光记忆”",
+  "size": [
+   636,
+   9553
+  ],
+  "path": "features/L9754-01.png"
+ },
+ {
+  "id": "L9754-02",
+  "group": "图文长图",
+  "label": "黄昏树影、走廊、教室与凉亭",
+  "date": "2026-03-06",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html",
+  "title": "定格2025 | 在一职的“闪光记忆”",
+  "size": [
+   632,
+   9567
+  ],
+  "path": "features/L9754-02.png"
+ },
+ {
+  "id": "L9096-01",
+  "group": "图文长图",
+  "label": "摄影比赛作品中的校门、花树和夜景",
+  "date": "2025-02-28",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202502/t20250228_9096.html",
+  "title": "祝贺！这些师生在学校摄影比赛获奖",
+  "size": [
+   726,
+   8834
+  ],
+  "path": "features/L9096-01.png"
+ },
+ {
+  "id": "L9238-01",
+  "group": "图文长图",
+  "label": "花期校园全景与教学楼",
+  "date": "2025-05-06",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202505/t20250506_9238.html",
+  "title": "在一职，过春天 | 立夏日，封存一个“花花的一职”",
+  "size": [
+   728,
+   9567
+  ],
+  "path": "features/L9238-01.png"
+ },
+ {
+  "id": "L9238-02",
+  "group": "图文长图",
+  "label": "校园花木与树荫",
+  "date": "2025-05-06",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202505/t20250506_9238.html",
+  "title": "在一职，过春天 | 立夏日，封存一个“花花的一职”",
+  "size": [
+   728,
+   5442
+  ],
+  "path": "features/L9238-02.png"
+ },
+ {
+  "id": "L9000-01",
+  "group": "图文长图",
+  "label": "校史回顾中的旧校址与新校园",
+  "date": "2024-12-27",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202412/t20241227_9000.html",
+  "title": "启航！跟着小鹅来一场穿梭41年的时光旅行",
+  "size": [
+   634,
+   9618
+  ],
+  "path": "features/L9000-01.png"
+ },
+ {
+  "id": "L8268-01",
+  "group": "图文长图",
+  "label": "摄影作品中的树荫与架空层",
+  "date": "2024-01-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202401/t20240112_8268.html",
+  "title": "阳光下成长 逐梦新时代丨校园文化艺术节获奖作品展示 摄影类和艺术作品类（书法）",
+  "size": [
+   912,
+   9055
+  ],
+  "path": "features/L8268-01.png"
+ },
+ {
+  "id": "L10225-01",
+  "group": "图文长图",
+  "label": "军训场地、林下空间与楼前广场",
+  "date": "2026-11-17",
+  "source": "https://www.lzyzx.net/xydt/xyxw/202611/t20261117_10225.html",
+  "title": "滴——！存档一份柳一职军训记忆",
+  "size": [
+   730,
+   7345
+  ],
+  "path": "features/L10225-01.png"
+ },
+ {
+  "id": "L10198-01",
+  "group": "图文长图",
+  "label": "运动会开幕式俯拍与夜间照明",
+  "date": "2026-11-05",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202611/t20261105_10198.html",
+  "title": "灯光璀璨，青春当“燃”！直击柳一职教育集团第五届运动会开幕式",
+  "size": [
+   634,
+   7101
+  ],
+  "path": "features/L10198-01.png"
+ },
+ {
+  "id": "L10208-01",
+  "group": "图文长图",
+  "label": "田径跑道、跳高区与场边绿化",
+  "date": "2026-11-05",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202611/t20261105_10208.html",
+  "title": "奔跑、跳跃、投掷！锁定一职er在运动会田径比赛的活力身影~",
+  "size": [
+   632,
+   7086
+  ],
+  "path": "features/L10208-01.png"
+ },
+ {
+  "id": "L10115-01",
+  "group": "图文长图",
+  "label": "开学典礼、运动场和教学楼连廊",
+  "date": "2026-10-21",
+  "source": "https://www.lzyzx.net/xydt/xyxw/202610/t20261021_10115.html",
+  "title": "秋风为序 奋楫前行——柳州一职校举行2026-2027学年上学期开学典礼",
+  "size": [
+   637,
+   6859
+  ],
+  "path": "features/L10115-01.png"
+ },
+ {
+  "id": "L9836-01",
+  "group": "图文长图",
+  "label": "春季长跑与校园林荫道",
+  "date": "2026-03-31",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202603/t20260331_9836.html",
+  "title": "在一职，活力满满 | 奔跑在一职的春日里",
+  "size": [
+   553,
+   3476
+  ],
+  "path": "features/L9836-01.png"
+ },
+ {
+  "id": "L8527-01",
+  "group": "图文长图",
+  "label": "树荫路段、亭子与体育活动",
+  "date": "2024-05-21",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202405/t20240521_8527.html",
+  "title": "在一职，活力满满 | 捕捉春日里肆意奔跑的身影~",
+  "size": [
+   906,
+   8623
+  ],
+  "path": "features/L8527-01.png"
+ },
+ {
+  "id": "L8555-01",
+  "group": "图文长图",
+  "label": "户外篮球场和篮架",
+  "date": "2024-05-21",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202405/t20240521_8555.html",
+  "title": "明天放学！篮球全明星赛！来看！",
+  "size": [
+   909,
+   2614
+  ],
+  "path": "features/L8555-01.png"
+ },
+ {
+  "id": "L8836-01",
+  "group": "图文长图",
+  "label": "田径场看台和跑道",
+  "date": "2024-11-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241112_8836.html",
+  "title": "激情与梦想齐飞——交通运输系成功举办第五届田径运动会",
+  "size": [
+   682,
+   3272
+  ],
+  "path": "features/L8836-01.png"
+ },
+ {
+  "id": "L8876-01",
+  "group": "图文长图",
+  "label": "球场围网及场边楼群",
+  "date": "2024-11-14",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202411/t20241114_8876.html",
+  "title": "青春似火，超越自我——机械及自动化系成功举办第五届田径运动会",
+  "size": [
+   690,
+   2416
+  ],
+  "path": "features/L8876-01.png"
+ },
+ {
+  "id": "L10207-01",
+  "group": "图文长图",
+  "label": "校园市集、遮阳篷和铺地",
+  "date": "2026-11-05",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202611/t20261105_10207.html",
+  "title": "把营销课堂“搬到”市集一线——柳州一职校商贸文旅系举办2026年“营销节”活动",
+  "size": [
+   635,
+   1751
+  ],
+  "path": "features/L10207-01.png"
+ },
+ {
+  "id": "L9950-01",
+  "group": "图文长图",
+  "label": "家长开放日的教室、摄影棚与汽修实训",
+  "date": "2026-06-11",
+  "source": "https://www.lzyzx.net/xydt/xyxw/202606/t20260611_9950.html",
+  "title": "打卡柳一职家长开放日！一起沉浸式解锁一职er的职教成长图鉴",
+  "size": [
+   545,
+   6788
+  ],
+  "path": "features/L9950-01.png"
+ },
+ {
+  "id": "L9903-01",
+  "group": "图文长图",
+  "label": "食堂开放日的操作间与窗口",
+  "date": "2026-05-20",
+  "source": "https://www.lzyzx.net/xydt/xyxw/202605/t20260520_9903.html",
+  "title": "眼见为“食”，安全相伴——柳一职开展食堂开放日活动",
+  "size": [
+   542,
+   1554
+  ],
+  "path": "features/L9903-01.png"
+ },
+ {
+  "id": "L9727-01",
+  "group": "图文长图",
+  "label": "食堂档口招牌、柜台与菜品",
+  "date": "2026-01-14",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202601/t20260114_9727.html",
+  "title": "寻味一职 | 过去一年，你吃得如何？一职er舌尖上的美食地图请查收",
+  "size": [
+   633,
+   9615
+  ],
+  "path": "features/L9727-01.png"
+ },
+ {
+  "id": "L9727-02",
+  "group": "图文长图",
+  "label": "食堂不同窗口和菜单",
+  "date": "2026-01-14",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202601/t20260114_9727.html",
+  "title": "寻味一职 | 过去一年，你吃得如何？一职er舌尖上的美食地图请查收",
+  "size": [
+   639,
+   4041
+  ],
+  "path": "features/L9727-02.png"
+ },
+ {
+  "id": "L7869-01",
+  "group": "图文长图",
+  "label": "教室、烹饪与电脑实训室",
+  "date": "2023-06-21",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202306/t20230621_7869.html",
+  "title": "开学第一周 | 认真的你们，就是春日校园里最美的风景",
+  "size": [
+   750,
+   10484
+  ],
+  "path": "features/L7869-01.jpg"
+ },
+ {
+  "id": "L8197-01",
+  "group": "图文长图",
+  "label": "门楼入口、报告厅和烹饪实训",
+  "date": "2023-12-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231229_8197.html",
+  "title": "嘟嘟嘟——坐上一职的职业教育体验列车，我们出发吧！",
+  "size": [
+   913,
+   8142
+  ],
+  "path": "features/L8197-01.png"
+ },
+ {
+  "id": "L8197-02",
+  "group": "图文长图",
+  "label": "汽车、模拟驾驶和实训车间",
+  "date": "2023-12-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231229_8197.html",
+  "title": "嘟嘟嘟——坐上一职的职业教育体验列车，我们出发吧！",
+  "size": [
+   912,
+   9014
+  ],
+  "path": "features/L8197-02.png"
+ },
+ {
+  "id": "L8197-03",
+  "group": "图文长图",
+  "label": "驾驶舱、电子实训与工位",
+  "date": "2023-12-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231229_8197.html",
+  "title": "嘟嘟嘟——坐上一职的职业教育体验列车，我们出发吧！",
+  "size": [
+   913,
+   8523
+  ],
+  "path": "features/L8197-03.png"
+ },
+ {
+  "id": "L8197-04",
+  "group": "图文长图",
+  "label": "物流叉车与室外实训",
+  "date": "2023-12-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231229_8197.html",
+  "title": "嘟嘟嘟——坐上一职的职业教育体验列车，我们出发吧！",
+  "size": [
+   913,
+   8662
+  ],
+  "path": "features/L8197-04.png"
+ },
+ {
+  "id": "L8197-05",
+  "group": "图文长图",
+  "label": "实训机房、车间与门楼立柱",
+  "date": "2023-12-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231229_8197.html",
+  "title": "嘟嘟嘟——坐上一职的职业教育体验列车，我们出发吧！",
+  "size": [
+   911,
+   7520
+  ],
+  "path": "features/L8197-05.png"
+ },
+ {
+  "id": "L8133-01",
+  "group": "图文长图",
+  "label": "电商实训室",
+  "date": "2023-12-28",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202312/t20231228_8133.html",
+  "title": "开战！一职校京东实训室“618”“京”彩来袭！",
+  "size": [
+   911,
+   4520
+  ],
+  "path": "features/L8133-01.png"
+ },
+ {
+  "id": "L9038-01",
+  "group": "图文长图",
+  "label": "2024 年校园摄影中的林荫道、凉亭与楼间天桥",
+  "date": "2025-01-12",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202501/t20250112_9038.html",
+  "title": "定格2024 | 在一职的“闪光记忆”",
+  "size": [
+   723,
+   9615
+  ],
+  "path": "features/L9038-01.png"
+ },
+ {
+  "id": "L9355-01",
+  "group": "图文长图",
+  "label": "用餐区、档口和室内灯箱",
+  "date": "2025-06-23",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202506/t20250623_9355.html",
+  "title": "我校顺利开展“光盘有礼·文明用餐”主题打卡活动",
+  "size": [
+   647,
+   2177
+  ],
+  "path": "features/L9355-01.png"
+ },
+ {
+  "id": "L9222-01",
+  "group": "图文长图",
+  "label": "读书日的报告厅与户外书摊",
+  "date": "2025-04-29",
+  "source": "https://www.lzyzx.net/xydt/tbbd/202504/t20250429_9222.html",
+  "title": "启智润心·阅见未来 | 一起走进柳一职的第30个世界读书日",
+  "size": [
+   725,
+   5296
+  ],
+  "path": "features/L9222-01.png"
+ },
+ {
+  "id": "BV1qZ4y1C7Qe",
+  "group": "视频",
+  "label": "【航拍校园】柳州市第一职业技术学校",
+  "source": "https://www.bilibili.com/video/BV1qZ4y1C7Qe/",
+  "date": "2022-05-03",
+  "title": "小岑同学XC",
+  "seconds": 36,
+  "cues": [
+   [
+    0,
+    "楼群全景"
+   ],
+   [
+    5,
+    "楼间绿化"
+   ],
+   [
+    10,
+    "树阵广场与道路"
+   ],
+   [
+    20,
+    "教学楼内院"
+   ],
+   [
+    30,
+    "跑道与球场"
+   ]
+  ],
+  "times": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "size": [
+   4800,
+   2700
+  ],
+  "path": "previews/BV1qZ4y1C7Qe.jpg"
+ },
+ {
+  "id": "BV1oP4y1T7Tf",
+  "group": "视频",
+  "label": "柳州市第一职业技术学校宣传片",
+  "source": "https://www.bilibili.com/video/BV1oP4y1T7Tf/",
+  "date": "2022-03-24",
+  "title": "wceeeeee",
+  "seconds": 261,
+  "cues": [
+   [
+    25,
+    "树荫路"
+   ],
+   [
+    50,
+    "食堂"
+   ],
+   [
+    75,
+    "羽毛球场"
+   ],
+   [
+    130,
+    "水面晚霞"
+   ],
+   [
+    160,
+    "校名石"
+   ],
+   [
+    180,
+    "门楼正面"
+   ]
+  ],
+  "times": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   75,
+   80,
+   85,
+   90,
+   95,
+   100,
+   105,
+   110,
+   115,
+   120,
+   125,
+   130,
+   135,
+   140,
+   145,
+   150,
+   155,
+   160,
+   165,
+   170,
+   175,
+   180,
+   185,
+   190,
+   195,
+   200,
+   205,
+   210,
+   215,
+   220,
+   225,
+   230,
+   235,
+   240,
+   245,
+   250,
+   255,
+   260
+  ],
+  "size": [
+   4800,
+   2700
+  ],
+  "path": "previews/BV1oP4y1T7Tf.jpg"
+ },
+ {
+  "id": "BV1ZV411t7zC",
+  "group": "视频",
+  "label": "【校园周末日常VLOG】柳州市第一职业技术学校 信息系 19数字1班作品",
+  "source": "https://www.bilibili.com/video/BV1ZV411t7zC/",
+  "date": "2021-01-17",
+  "title": "天空遇见赤色彗星",
+  "seconds": 297,
+  "cues": [
+   [
+    5,
+    "楼梯间"
+   ],
+   [
+    42,
+    "黑板与讲台"
+   ],
+   [
+    85,
+    "食堂窗口"
+   ],
+   [
+    95,
+    "食堂外景"
+   ],
+   [
+    111,
+    "校园道路"
+   ],
+   [
+    138,
+    "图书馆书架"
+   ]
+  ],
+  "times": [
+   0,
+   5,
+   10,
+   16,
+   21,
+   27,
+   32,
+   37,
+   42,
+   48,
+   53,
+   58,
+   64,
+   69,
+   75,
+   80,
+   85,
+   90,
+   95,
+   100,
+   106,
+   111,
+   117,
+   122,
+   127,
+   133,
+   138,
+   143,
+   148,
+   153,
+   159,
+   164,
+   170,
+   175,
+   180,
+   185,
+   190,
+   195,
+   200,
+   205,
+   210,
+   216,
+   222,
+   227,
+   232,
+   237,
+   242,
+   247,
+   253,
+   259,
+   264,
+   269,
+   274,
+   279,
+   284,
+   289,
+   294
+  ],
+  "size": [
+   1600,
+   900
+  ],
+  "path": "previews/BV1ZV411t7zC.jpg"
+ },
+ {
+  "id": "BV1NzLQ6aEYP",
+  "group": "视频",
+  "label": "柳州铁道职业技术学院（柳一职联合办学点）2025级高职新生军训汇报展示~",
+  "source": "https://www.bilibili.com/video/BV1NzLQ6aEYP/",
+  "date": "2026-06-19",
+  "title": "青春一直笑",
+  "seconds": 29,
+  "cues": [
+   [
+    0,
+    "田径场俯视"
+   ],
+   [
+    10,
+    "场边树荫"
+   ],
+   [
+    25,
+    "草坪队形"
+   ]
+  ],
+  "times": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25
+  ],
+  "size": [
+   4800,
+   2700
+  ],
+  "path": "previews/BV1NzLQ6aEYP.jpg"
+ },
+ {
+  "id": "BV1s44y1674Z",
+  "group": "视频",
+  "label": "柳州一职环境",
+  "source": "https://www.bilibili.com/video/BV1s44y1674Z/",
+  "date": "2021-06-08",
+  "title": "bili小金条",
+  "seconds": 32,
+  "cues": [
+   [
+    0,
+    "教学楼外廊"
+   ],
+   [
+    10,
+    "楼间树冠"
+   ],
+   [
+    20,
+    "楼顶与远景"
+   ]
+  ],
+  "times": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "size": [
+   1600,
+   900
+  ],
+  "path": "previews/BV1s44y1674Z.jpg"
+ }
+];
+const grid=document.querySelector('#grid'), search=document.querySelector('input');
+let group='全部';
+function node(parent,tag,text,cls){
+ const el=document.createElement(tag);
+ if(cls)el.className=cls;
+ if(text)el.textContent=text;
+ parent.append(el);return el;
+}
+function link(parent,url,text,cls){
+ const a=node(parent,'a',text,cls);
+ a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+function clock(t){return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function shot(a,r,t){
+ const i=r.times.indexOf(t),s=node(a,'div','','shot');
+ s.style.backgroundImage='url("'+r.path+'")';
+ s.style.backgroundPosition=((i%10)/9*100)+'% '+(Math.floor(i/10)/9*100)+'%';
+}
+function render(){
+ grid.replaceChildren();
+ for(const r of rows){
+  if(group!=='全部'&&r.group!==group)continue;
+  const text=[r.label,r.title,r.date,r.id,r.group,JSON.stringify(r.cues)].join(' ').toLowerCase();
+  if(!search.value.trim().toLowerCase().split(/\s+/).every(k=>text.includes(k)))continue;
+  const card=node(grid,'article');
+  if(!r.cues){
+   const img=node(link(card,r.path,'','thumb'),'img');
+   img.alt=r.label;img.loading='lazy';img.src=r.path;
+   if(r.group==='图文长图')img.style.objectPosition='50% 35%';
+  }
+  const info=node(card,'div','','info'),meta=node(info,'div','','meta');
+  node(meta,'span',r.date||'日期不详');node(meta,'span',r.cues?'视频 · '+clock(r.seconds):r.group+' · '+r.size.join(' × '));
+  node(info,'h2',r.label);
+  const links=node(info,'div','','links');
+  if(r.cues){
+   link(links,r.source,'原片 ↗');node(links,'span',r.title);
+   const cues=node(info,'div','','cues');
+   for(const [t,name] of r.cues){const a=link(cues,r.source+'?t='+t);shot(a,r,t);node(a,'span',clock(t)+' '+name)}
+  }else{
+   link(links,r.path,r.id);link(links,r.source,'来源 ↗').title=r.title;
+  }
+ }
+ document.querySelector('#status').textContent=grid.childElementCount+' 项';
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ group=b.textContent;
+ document.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ render();
+});
+search.oninput=render;render();
+</script></html>
