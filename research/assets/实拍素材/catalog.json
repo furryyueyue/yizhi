@@ -1104,7 +1104,18 @@
     ],
     "bytes": 183727,
     "sha256": "c2b2e6f75d39ac85e4266b6dc4e9a8cb1b84e18b80a6ae782af0d43abb7e7622",
-    "path": "previews/BV1qZ4y1C7Qe.jpg"
+    "path": "previews/BV1qZ4y1C7Qe.jpg",
+    "video": {
+      "path": "videos/BV1qZ4y1C7Qe.mp4",
+      "url": "https://raw.githubusercontent.com/furryyueyue/yizhi/main/research/assets/%E5%AE%9E%E6%8B%8D%E7%B4%A0%E6%9D%90/videos/BV1qZ4y1C7Qe.mp4",
+      "bytes": 3256544,
+      "sha256": "8723e862648d84f456409fe6f6d76cba44b86c7100d331cc06160ca153d2cbae",
+      "audio": false,
+      "codec_name": "h264",
+      "width": 852,
+      "height": 480,
+      "duration": "35.046000"
+    }
   },
   {
     "id": "BV1oP4y1T7Tf",
@@ -1202,7 +1213,18 @@
     ],
     "bytes": 459509,
     "sha256": "3e1fd87043ade6f7d75110b08e8f1867137eeb0e4cd81a29601b6fc89ce9ea05",
-    "path": "previews/BV1oP4y1T7Tf.jpg"
+    "path": "previews/BV1oP4y1T7Tf.jpg",
+    "video": {
+      "path": "videos/BV1oP4y1T7Tf.mp4",
+      "url": "https://raw.githubusercontent.com/furryyueyue/yizhi/main/research/assets/%E5%AE%9E%E6%8B%8D%E7%B4%A0%E6%9D%90/videos/BV1oP4y1T7Tf.mp4",
+      "bytes": 23744992,
+      "sha256": "a80083b39e937f1d98d6ed45f4f0e3c87efcf25799004fa26b8416a5b5ba0d1d",
+      "audio": false,
+      "codec_name": "h264",
+      "width": 852,
+      "height": 480,
+      "duration": "260.546000"
+    }
   },
   {
     "id": "BV1ZV411t7zC",
@@ -1304,7 +1326,18 @@
     ],
     "bytes": 100854,
     "sha256": "d31d11e6116e74020d59ccce95aaece44049b8b0efc54f90e74339134f35bac1",
-    "path": "previews/BV1ZV411t7zC.jpg"
+    "path": "previews/BV1ZV411t7zC.jpg",
+    "video": {
+      "path": "videos/BV1ZV411t7zC.mp4",
+      "url": "https://raw.githubusercontent.com/furryyueyue/yizhi/main/research/assets/%E5%AE%9E%E6%8B%8D%E7%B4%A0%E6%9D%90/videos/BV1ZV411t7zC.mp4",
+      "bytes": 29140215,
+      "sha256": "2a415027fbae0d760f7dc31be99198c926504c53b0bdadf9dfa02de644063291",
+      "audio": false,
+      "codec_name": "h264",
+      "width": 852,
+      "height": 480,
+      "duration": "296.833000"
+    }
   },
   {
     "id": "BV1NzLQ6aEYP",
@@ -1343,7 +1376,18 @@
     ],
     "bytes": 155042,
     "sha256": "8c04eb8e8bfd243bc5670dc20ab05cedf5498eea8fa982c7f3c1c3623283f859",
-    "path": "previews/BV1NzLQ6aEYP.jpg"
+    "path": "previews/BV1NzLQ6aEYP.jpg",
+    "video": {
+      "path": "videos/BV1NzLQ6aEYP.mp4",
+      "url": "https://raw.githubusercontent.com/furryyueyue/yizhi/main/research/assets/%E5%AE%9E%E6%8B%8D%E7%B4%A0%E6%9D%90/videos/BV1NzLQ6aEYP.mp4",
+      "bytes": 3463210,
+      "sha256": "8d9d7ff06f6c2c98053d3091c8caec3e1e8d494ab3c8f2607537797f94da8744",
+      "audio": false,
+      "codec_name": "h264",
+      "width": 640,
+      "height": 360,
+      "duration": "28.633312"
+    }
   },
   {
     "id": "BV1s44y1674Z",
@@ -1383,6 +1427,17 @@
     ],
     "bytes": 43591,
     "sha256": "d2f8fa18dd4761c54f99f6d7b100dca11b95d420d16092360beeae9ec5c4c3ea",
-    "path": "previews/BV1s44y1674Z.jpg"
+    "path": "previews/BV1s44y1674Z.jpg",
+    "video": {
+      "path": "videos/BV1s44y1674Z.mp4",
+      "url": "https://raw.githubusercontent.com/furryyueyue/yizhi/main/research/assets/%E5%AE%9E%E6%8B%8D%E7%B4%A0%E6%9D%90/videos/BV1s44y1674Z.mp4",
+      "bytes": 3054846,
+      "sha256": "4da2bac2c6cb4ace1f9db4f87c78868f0cd399da09c7a4e425dece2adf8a0d6e",
+      "audio": false,
+      "codec_name": "h264",
+      "width": 852,
+      "height": 480,
+      "duration": "31.260000"
+    }
   }
 ]
