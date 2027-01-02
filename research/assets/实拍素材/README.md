@@ -1,6 +1,10 @@
 # 柳州市第一职业技术学校 · 实拍素材
 
-本次新增 35 张独立照片、31 张含实拍的图文长图和 5 部无声视频及其预览图。优先看 [校园航拍](https://www.bilibili.com/video/BV1qZ4y1C7Qe/)、[门楼正面](https://www.bilibili.com/video/BV1oP4y1T7Tf/?t=180) 和 [校方年度摄影集](https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html)。
+**[高清补充](高清补充/)**　23 张独立图片、8 页校方简章中的 32 处实拍和田径场视频的 480p 版本。可先看 [校门全景](高清补充/photos/P01-entrance.jpg)、[门楼侧面](高清补充/photos/P02-facade.jpg)、[双塔连廊](高清补充/pages/B05-bridges.jpg) 和 [食堂与宿舍](高清补充/pages/B03-living.jpg)。
+
+## 首批收录
+
+首批收录 35 张独立照片、31 张含实拍的图文长图和 5 部无声视频及其预览图。优先看 [校园航拍](https://www.bilibili.com/video/BV1qZ4y1C7Qe/)、[门楼正面](https://www.bilibili.com/video/BV1oP4y1T7Tf/?t=180) 和 [校方年度摄影集](https://www.lzyzx.net/xydt/tbbd/202603/t20260306_9754.html)。
 
 [单张照片](photos/) · [图文长图](features/) · [视频文件](videos/) · [视频预览](previews/) · [离线图册](index.html)
 
@@ -120,7 +124,9 @@
 
 ## 离线查看
 
-下载本目录的 `index.html`、`catalog.json` 和 `gather.py`，放在同一文件夹内。使用 Python 3.9 或以上版本运行 `python3 gather.py`。脚本会从 GitHub 获取本批 76 个文件并核对 SHA-256，可重复运行补齐缺项。默认输出到个人主目录下的 `YizhiReference`，也可以在命令末尾加上输出目录。
+[高清补充](高清补充/) 有独立图册和下载脚本。以下方法适用于首批文件。
+
+下载本目录的 `index.html`、`catalog.json` 和 `gather.py`，放在同一文件夹内。使用 Python 3.9 或以上版本运行 `python3 gather.py`。脚本会从 GitHub 获取首批 76 个文件并核对 SHA-256，可重复运行补齐缺项。默认输出到个人主目录下的 `YizhiReference`，也可以在命令末尾加上输出目录。
 
 如果已下载整个素材目录，直接打开 `index.html`。视频卡片提供离线画面和原发布页链接，预览帧可跳转到对应的在线时间点。旧压缩包需单独下载。工程根目录的源码 ZIP 按仓库设置不包含研究素材。
 
